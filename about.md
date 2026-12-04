@@ -36,7 +36,7 @@ about familiar stories.
 
 # Project Methodology
 
-Our project explores the historical evolution and cultural execution of gender representation among animal characters in popular English-language children's picture books [1, 3-5]. While most interpretations of literature often focus on human protagonists, nonhuman characters carry deep-seated social weight in early childhood socialization, commonly serving as unspoken conduits for gender norms and societal expectations [5-7].
+Our project explores the historical evolution and cultural execution of gender representation among animal characters in popular English-language children's picture books. While most interpretations of literature often focus on human protagonists, nonhuman characters carry deep-seated social weight in early childhood socialization, commonly serving as unspoken conduits for gender norms and societal expectations.
 
 To analyze these patterns, our digital methodology addresses three levels of
 Digital Humanities research: **Sources, Processing, and
@@ -49,16 +49,16 @@ our findings all shape what our audience is able to see.
 
 ## 1. Sources: Where Does Our Data Come From?
 
-Our primary research relies on the *Bears Will Be Boys* dataset created by researchers at *The Pudding* and *Polygraph* [3]. The sample contains **841 animal character records** across approximately **284 popular picture books** spanning from pre-1950 classics through the 2020s, accompanied by a **1,300 participant reader survey** [2, 8]. To break this down, roughly **30 books per decade** were sampled through careful selection using Goodreads community tags and review counts, the *New York Times* Children's Picture Book Bestseller List, and Miami University's Children's Book Database [3, 4].
+Our primary research relies on the *Bears Will Be Boys* dataset created by researchers at *The Pudding* and *Polygraph*. The sample contains **841 animal character records** across approximately **284 popular picture books** spanning from pre-1950 classics through the 2020s, accompanied by a **1,300 participant reader survey**. To break this down, roughly **30 books per decade** were sampled through careful selection using Goodreads community tags and review counts, the *New York Times* Children's Picture Book Bestseller List, and Miami University's Children's Book Database.
 
 We use two datasets from the project:
 
 - **`kids-book-animals.csv`**: Records of 841 animal characters
   appearing in children's books, including book title,
-  animal species, animal group, explicit pronoun, author, publication year/decade, publisher, ISBN, Goodreads review metrics, and book description [3, 4].
+  animal species, animal group, explicit pronoun, author, publication year/decade, publisher, ISBN, Goodreads review metrics, and book description.
 - **`survey-animal-stories.csv`**: Survey responses collected
   from ~1,300 participants asked to imagine and complete stories
-  involving animal characters without textual context [2, 8].
+  involving animal characters without textual context.
 
 The book dataset contains 841 animal-character records
 associated with approximately 284 unique books. The
@@ -81,9 +81,9 @@ books also means that less widely circulated and
 independently published works may be underrepresented.
 
 To preserve analytical consistency across decades of publication, strict methodological boundaries and exclusions were established:
-* **Excluded Formats**: Story collections and anthologies (such as *Grimm's Fairy Tales*) were excluded to focus on single picture book narratives [3].
+* **Excluded Formats**: Story collections and anthologies (such as *Grimm's Fairy Tales*) were excluded to focus on single picture book narratives.
 * **Excluded Animal Categories**: Animals referenced exclusively in plural groups (e.g., "the birds") and species names that indicate biological sex (e.g., cow, hen, rooster, gander) were removed.
-* **Excluded Visual & Implicit Cues**: Character gender was strictly coded from directly articulated pronouns in the text, such as he/him, she/her, and it/they [2, 8]. Non-linguistic indicators, for example, illustrations, character clothing, and names, were intentionally left out [10]. As shown by scholars focusing on visual culture, visual cues can project a "masculine default" even when text remains neutral [9-11].
+* **Excluded Visual & Implicit Cues**: Character gender was strictly coded from directly articulated pronouns in the text, such as he/him, she/her, and it/they. Non-linguistic indicators, for example, illustrations, character clothing, and names, were intentionally left out. As shown by scholars focusing on visual culture, visual cues can project a "masculine default" even when text remains neutral.
 * **Excluded Metadata**: Human characters, author/illustrator personal demographics, and library circulation numbers were excluded from the primary dataset.
 
 ## 2. Processing: How Did We Work With the Data?
@@ -100,7 +100,7 @@ and organized them into three broad categories:
 - She/her
 - Gender-neutral or other pronouns, including it and they
 
-Character records were grouped by species (e.g., bear, dog, mouse, bird, rabbit) and pronoun type to track the ratio of masculine default pronouns ('he/him') against feminine ('she/her') and neutral ('it/they') designations across publication decades [3-5, 12, 13].
+Character records were grouped by species (e.g., bear, dog, mouse, bird, rabbit) and pronoun type to track the ratio of masculine default pronouns ('he/him') against feminine ('she/her') and neutral ('it/they') designations across publication decades.
 
 We then compared these categories across different animal
 species and publication periods.
@@ -182,7 +182,7 @@ We use several digital tools and methods:
 
 We use Tableau to create interactive visualizations
 that help readers explore gender representation across
-species, categories, and other variables. To map changes in gender ratios over time and measure representation against reader ratings, we developed 100% stacked bar graphs, longitudinal line graphs, scatter plots, and grouped bar charts [3-5, 7].
+species, categories, and other variables. To map changes in gender ratios over time and measure representation against reader ratings, we developed 100% stacked bar graphs, longitudinal line graphs, scatter plots, and grouped bar charts.
 
 **Palladio and network visualization**
 
