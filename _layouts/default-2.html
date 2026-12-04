@@ -19,12 +19,10 @@
     <header class="masthead" role="banner">
       <div class="masthead-top">
         <span class="stamp">DGTHUM 101 · Digital Humanities Research</span>
-        {% if page.url != '/' %}<span class="kicker-label">{{ page.title }}</span>{% endif %}
+        <span class="kicker-label">{{ page.title }}</span>
       </div>
-      {% if page.url == '/' %}
       <h1 class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
       <p class="site-tagline">{{ site.description }}</p>
-      {% endif %}
     </header>
 
     {% include navigation.html %}
