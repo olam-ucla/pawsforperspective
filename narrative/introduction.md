@@ -27,9 +27,9 @@ Our project draws on two datasets from Melanie Walsh’s “Bears Will Be Boys�
 
 ## Research Questions
 
-1. Which animal groups are most often called “he” or “she,” and how does that pattern change when we group characters by size or feeding habits?
-2. How did the share of characters referred to as “she” vary across publication years in our historical analysis, which focuses on books published from 1950 onward?
-3. When people tell their own stories about the same animals, how do their pronoun choices compare with those in the books?
+**1.** Which animal groups are most often called “he” or “she,” and how does that pattern change when we group characters by size or feeding habits?
+**2.** How did the share of characters referred to as “she” vary across publication years in our historical analysis, which focuses on books published from 1950 onward?
+**3.** When people tell their own stories about the same animals, how do their pronoun choices compare with those in the books?
 
 ## Why This Matters
 
