@@ -30,7 +30,7 @@ Our original dataset identifies animals by species but does not record their eco
 
 **Omnivores/scavengers:** Animals that consume both plant and animal matter or feed on remains left by other animals.
 
-These categories simplify complex ecological relationships. Some animals can be both predators and prey, while others have different diets depending on their environments. We assigned each species one primary category based on its typical characteristics. This makes comparisons possible but means our findings partly depend on our classification decisions.
+These categories simplify complex ecological relationships. Some animals can be both predators and prey, while others have different diets depending on their environments. We assigned each species one primary category based on its typical characteristics. This makes comparisons possible but means our findings are restricted by our classification decisions.
 
 We also compared ecological roles across the four size categories used in our previous analysis to explore whether these relationships varied by animal size.
 
@@ -57,12 +57,10 @@ These differences suggest that ecological role and size may interact with pronou
 
 Our findings partly support Wood's research on gender stereotypes in children's films. Predators are the most male-dominated group in both studies. However, our results do not reproduce the stronger division between male predators and female prey that Wood identified. In our collection, prey animals are still predominantly referred to as “he.” This suggests that the masculine default extends across ecological roles rather than being limited to animals associated with hunting or aggression.
 
-One possible explanation is that the male default operates before an animal's specific role is considered. Lambdin and her coauthors' “Animal = Male Hypothesis” suggests that people often assume unfamiliar animals are male, even without explicit gender information (471–82). If authors and readers share this assumption, masculine pronouns may become the automatic choice regardless of whether a character is a predator or prey.
+One possible explanation is that the male default happens regardless of the animal's role. Lambdin and her coauthors' “Animal = Male Hypothesis” suggests that people often assume unfamiliar animals are male, even without explicit gender information (471–82). If authors and readers share this assumption, masculine pronouns may become the automatic choice regardless of whether a character is a predator or prey.
 
 The stronger male representation among predators may also reflect cultural associations between masculinity and aggression, strength, and dominance. These associations could make it easier to imagine hunting animals as male, although our data cannot establish whether authors consciously make these connections.
 
 Animal behavior may also shape how readers interpret gender. Kaja Hacin-Beyazoglu and her coauthors found that young children use activities, emotions, and occupations to assign gender to illustrated animal characters (87–101). This suggests that what an animal does in a story can matter as much as its species or appearance. However, because our dataset only records pronouns, we cannot directly examine these behaviors.
-
-The distinction between gender assignment and equitable representation remains important. Madeleine Pownall and Nathan Heflick found that male characters in the Mr. Men and Little Miss series were more often adventurous and active, while female characters were more frequently domestic and passive (758–73). A character can therefore be referred to as “she” without challenging traditional gender stereotypes. Pronouns tell us how characters are gendered, but not whether they receive equal agency, complexity, or narrative importance.
 
 Ultimately, predators have the strongest male imbalance, but the pattern is not exclusive to them. Across predators, prey, and omnivores, “he/him” remains dominant. Ecological role appears to influence the degree of imbalance without overturning the broader male default.
