@@ -3,7 +3,17 @@ layout: default
 title: Conclusion
 ---
 
-# Conclusion
+<div class="chapter-banner" style="background-image:url('{{ '/images/collage/caterpillar.jpg' | relative_url }}')">
+  <span class="chapter-kicker">CHAPTER 07</span>
+  <h1>Conclusion</h1>
+  <p>What do these patterns ultimately tell us? In this section, we cover:</p>
+  <div class="chapter-jumps">
+    <a href="#what-have-we-learned">What We Learned</a>
+    <a href="#returning-to-our-research-questions">Our Research Questions</a>
+    <a href="#broader-implications">Broader Implications</a>
+    <a href="#limitations-and-future-research">Limitations &amp; Future Research</a>
+  </div>
+</div>
 
 ## What Have We Learned?
 
