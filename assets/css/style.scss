@@ -483,3 +483,35 @@ body {
 }
 .page-nav-next { margin-left: auto; text-align: right; }
 .page-nav a:hover { border-color: #9e4424; }
+/* ---------- Animations ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+
+  .main-content { animation: fade-up 0.6s ease both; }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.is-visible { opacity: 1; transform: none; }
+
+  .explore-card,
+  .page-nav a,
+  .wrap-right img,
+  .wrap-left img {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .explore-card:hover,
+  .page-nav a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  }
+  .wrap-right img:hover,
+  .wrap-left img:hover { transform: scale(1.03); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: none; }
+}
