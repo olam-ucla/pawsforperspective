@@ -3,7 +3,17 @@ layout: default
 title: Reader Perceptions
 ---
 
-# Reader Perceptions
+<div class="chapter-banner" style="background-image:url('{{ '/images/llama.jpeg' | relative_url }}')">
+  <span class="chapter-kicker">CHAPTER 06</span>
+  <h1>Reader Perceptions</h1>
+  <p>How do people assign gender to animals? In this section, we cover:</p>
+  <div class="chapter-jumps">
+    <a href="#how-do-readers-perceive-animal-characters">The Question</a>
+    <a href="#survey-methodology">Survey Methodology</a>
+    <a href="#findings">Findings</a>
+    <a href="#interpretation">Interpretation</a>
+  </div>
+</div>
 
 ## How Do Readers Perceive Animal Characters?
 
