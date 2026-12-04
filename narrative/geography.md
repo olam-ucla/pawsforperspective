@@ -29,6 +29,4 @@ _Global Distribution of Children’s Book Publisher Headquarters. This map shows
 New York City is home to 81 of the 117 imprints (69.2%). London comes second with 8.5%. Together, the two cities account for about 78% of the mapped imprints, leaving the remaining 15 cities to share about 22%.
 ## Interpretation and Limitations
 
-That concentration matters when we return to our question about animal pronouns. When we report how often an animal is called “he” or “she” across the collection, books associated with New York imprints contribute heavily to the total. We would need to compare the books themselves before we could say whether pronoun choices differ by publisher or city.
-
-A headquarters address also answers a narrower question than the page title might suggest. It tells us where we located the imprint. It leaves open where the author wrote the story, where a child read it, and whether the publisher occupied that address when the book first appeared. The map helps us describe whose catalog we’re looking at and how far we can reasonably extend our findings.
+That concentration matters when we return to our question about animal pronouns. When we look at the books in the dataset, the majority belong to publishers in New York City. But we would need to compare the books themselves before we could say whether pronoun choices differ by publisher or city.
