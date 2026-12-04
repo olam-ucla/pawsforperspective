@@ -1,0 +1,76 @@
+<section class="lab" id="pronoun-lab" aria-labelledby="lab-title">
+<span class="stamp stamp-ink">Interactive Thought Experiment</span>
+<h3 id="lab-title" class="lab-title">Which pronoun did you picture?</h3>
+<p>Pick an animal, read the neutral prompt, then log the pronoun you pictured first. Try a few animals and watch your own pattern build up.</p>
+<span class="lab-step">1. Choose an animal</span>
+<div class="lab-row" id="lab-animals" role="group" aria-label="Choose an animal character"></div>
+<div class="lab-prompt" aria-live="polite">“A talking <span class="lab-slot" id="lab-animal-word">bear</span> puts on a coat, carries a satchel to school, and opens a notebook. What did <span class="lab-slot" id="lab-pronoun-slot">he / she / they</span> write first?”</div>
+<span class="lab-step">2. Which pronoun did you picture?</span>
+<div class="lab-row" role="group" aria-label="Choose the pronoun you pictured">
+<button type="button" class="btn btn-he" data-pronoun="He">He</button>
+<button type="button" class="btn btn-she" data-pronoun="She">She</button>
+<button type="button" class="btn" data-pronoun="They / Neutral">They / Neutral</button>
+</div>
+<div class="lab-feedback" aria-live="polite"><p id="lab-feedback-text">Select an animal, then a pronoun, to log your instinct.</p></div>
+<div class="lab-tally" id="lab-tally" aria-label="Your logged pronoun choices"></div>
+<p class="lab-summary" id="lab-summary"></p>
+<button type="button" class="btn" id="lab-reset" style="margin-top:.75rem">Reset my answers</button>
+</section>
+<script>
+(function () {
+  var root = document.getElementById('pronoun-lab');
+  if (!root) return;
+  var animals = ['bear', 'cat', 'duck', 'rabbit', 'fox', 'mouse'];
+  var notes = {
+    bear: 'A talking bear in a coat often triggers an instant “he”. In DeLoache et al.’s study, mothers called 95% of unspecified picture-book characters male.',
+    cat: 'Did your picture shift from the bear to the cat? Our Species & Gender page asks whether different animals pull readers toward different pronouns.',
+    duck: 'Comparing bear, cat and duck lets us ask our core question: is “he” an equally good guess for every animal?'
+  };
+  var cur = 'bear', picks = {};
+  var animalRow = document.getElementById('lab-animals');
+  var tally = document.getElementById('lab-tally');
+  var fb = document.getElementById('lab-feedback-text');
+  var slot = document.getElementById('lab-pronoun-slot');
+  var word = document.getElementById('lab-animal-word');
+  var summary = document.getElementById('lab-summary');
+
+  function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  function note(a) {
+    return notes[a] || 'Was “he” as automatic for the ' + a + ' as it was for the bear? That is the species question our Species & Gender page explores.';
+  }
+  function render() {
+    animalRow.innerHTML = '';
+    tally.innerHTML = '';
+    animals.forEach(function (a) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'btn';
+      b.textContent = cap(a);
+      b.setAttribute('aria-pressed', a === cur ? 'true' : 'false');
+      b.addEventListener('click', function () { cur = a; word.textContent = a; slot.textContent = picks[a] ? picks[a].toLowerCase() : 'he / she / they'; fb.textContent = note(a); render(); });
+      animalRow.appendChild(b);
+      var c = document.createElement('div');
+      c.className = 'tally-cell';
+      c.innerHTML = '<b>' + cap(a) + '</b><span>' + (picks[a] || '—') + '</span>';
+      tally.appendChild(c);
+    });
+    var keys = Object.keys(picks), he = 0, she = 0, they = 0;
+    keys.forEach(function (k) { if (picks[k] === 'He') he++; else if (picks[k] === 'She') she++; else they++; });
+    summary.textContent = keys.length ? 'Your picks so far: He ' + he + ' · She ' + she + ' · They/Neutral ' + they + ' (out of ' + keys.length + ' animals)' : '';
+  }
+  root.querySelectorAll('[data-pronoun]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var p = btn.getAttribute('data-pronoun');
+      picks[cur] = p;
+      slot.textContent = p.toLowerCase();
+      fb.textContent = 'You pictured “' + p + '” for the ' + cur + '. ' + note(cur);
+      render();
+    });
+  });
+  document.getElementById('lab-reset').addEventListener('click', function () {
+    picks = {}; cur = 'bear'; word.textContent = 'bear'; slot.textContent = 'he / she / they';
+    fb.textContent = 'Select an animal, then a pronoun, to log your instinct.'; render();
+  });
+  render();
+})();
+</script>
