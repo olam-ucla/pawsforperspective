@@ -3,85 +3,40 @@
 <head>
   <meta charset="UTF-8">
   {% seo %}
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;800;900&family=Work+Sans:ital,wght@0,400;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/riso.css' | relative_url }}">
+  <script src="{{ '/assets/js/critters.js' | relative_url }}" defer></script>
 </head>
 
 <body>
   <a id="skip-to-content" href="#content">Skip to the content.</a>
 
-  <header class="site-header" role="banner">
+  <div class="page-grid">
 
-    <!-- Collage -->
-    <div class="collage-hero" aria-hidden="true">
-      {% assign ok_types = ".jpg .jpeg .png .webp .gif .avif .svg" %}
-      {% assign shown = 0 %}
-      {% assign found = 0 %}
-
-      {% for f in site.static_files %}
-        {% assign p = f.path | downcase %}
-        {% if p contains 'collage' %}
-          {% assign ext = f.extname | downcase %}
-          {% if ext != '.txt' and ext != '.md' %}
-            {% assign found = found | plus: 1 %}
-            {% if ok_types contains ext and shown < 9 %}
-              <img src="{{ f.path | uri_escape | relative_url }}" alt="">
-              {% assign shown = shown | plus: 1 %}
-            {% endif %}
-          {% endif %}
-        {% endif %}
-      {% endfor %}
-    </div>
-
-    <div class="site-header-overlay"></div>
-
-    {% if shown == 0 %}
-      {% if found == 0 %}
-        <p class="collage-hint">Collage: no pictures found. Upload them to a folder named collage (images/collage).</p>
-      {% else %}
-        <p class="collage-hint">Collage: found {{ found }} file(s) in the collage folder, but not a supported type. Use .jpg, .jpeg, .png, .webp or .gif.</p>
-      {% endif %}
-    {% endif %}
-
-    <div class="site-header-text">
-      <h1 class="site-title">
-        <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      </h1>
+    <header class="masthead" role="banner">
+      <div class="masthead-top">
+        <span class="stamp">DGTHUM 101 · Digital Humanities Research</span>
+        <span class="kicker-label">{{ page.title }}</span>
+      </div>
+      <h1 class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
       <p class="site-tagline">{{ site.description }}</p>
-    </div>
+    </header>
 
-  </header>
+    {% include navigation.html %}
 
-  <!-- Custom Navigation -->
-  {% include navigation.html %}
+    <main id="content" class="main-content" role="main">
+      {{ content }}
 
-  <!-- Main page content -->
-  <main id="content" class="main-content" role="main">
+      {% include inspired-by.html %}
 
-    {{ content }}
-    {% include page-nav.html %}
-    <footer class="site-footer">
-      <span class="site-footer-owner">{{ site.title }} &middot; DGTHUM 101</span>
-    </footer>
+      <footer class="site-footer">
+        {{ site.title }} · DGTHUM 101
+      </footer>
+    </main>
 
-  </main>
-  <script>
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches &&
-        'IntersectionObserver' in window) {
-      var els = document.querySelectorAll(
-        '.main-content h2, .main-content figure, .main-content iframe, .explore-card');
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
-        });
-      }, { threshold: 0.1 });
-      els.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
-    }
-  </script>
+  </div>
 </body>
 </html>
-
-
