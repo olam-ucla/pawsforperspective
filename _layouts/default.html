@@ -38,5 +38,16 @@
     </main>
 
   </div>
+    <script>
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+      var els = document.querySelectorAll('.main-content > h2, .main-content > p, .main-content > ol, .main-content > ul, .main-content > blockquote, .main-content figure, .main-content iframe, .explore-card, .page-nav');
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      els.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+    }
+  </script>
 </body>
 </html>
