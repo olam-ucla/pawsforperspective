@@ -3,7 +3,16 @@ layout: default
 title: Introduction
 ---
 
-# Introduction
+<div class="chapter-banner" style="background-image:url('{{ '/images/BrownBear.jpeg' | relative_url }}')">
+  <span class="chapter-kicker">CHAPTER 01</span>
+  <h1>Introduction</h1>
+  <p>Why study the gender of animal characters? In this section, we cover:</p>
+  <div class="chapter-jumps">
+    <a href="#research-background">Research Background</a>
+    <a href="#central-research-question">Research Questions</a>
+    <a href="#why-this-matters">Why This Matters</a>
+  </div>
+</div>
 
 ## Research Background
 
