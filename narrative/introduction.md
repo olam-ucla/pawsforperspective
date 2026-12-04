@@ -9,7 +9,6 @@ title: Introduction
   <p>Why study the gender of animal characters? In this section, we cover:</p>
   <div class="chapter-jumps">
     <a href="#research-background">Research Background</a>
-    <a href="#central-research-question">Research Questions</a>
     <a href="#why-this-matters">Why This Matters</a>
   </div>
 </div>
@@ -24,14 +23,6 @@ title: Introduction
 Janice McCabe and her colleagues offer one reason to start with animals. They examined 5,618 American children’s books across the twentieth century and found that male characters appeared in central roles about 1.6 times as often as female characters. The largest disparity was among animals (McCabe et al. 197, 209). That made us curious about what happens inside the category “animal.” A bookshelf full of stories about male wolves and female ducks could have equal numbers of each gender and still give a child a fairly predictable idea of who will show up when a story begins in the woods.
 
 Our project draws on two datasets from Melanie Walsh’s “Bears Will Be Boys” for The Pudding. The first records how picture books refer to animal characters, including pronouns, names, titles, and family relationships. Calling a rabbit “Mother Rabbit,” for example, tells us something about how the story identifies her even if the sentence contains no pronoun. The second dataset records how people continued a short story about an animal. We use the books to study published choices and the survey to see what words people supply when the next sentence is theirs to write.
-
-## Research Questions
-
-**1.** Which animal groups are most often called “he” or “she,” and how does that pattern change when we group characters by size or feeding habits?
-
-**2.** How did the share of characters referred to as “she” vary across publication years in our historical analysis, which focuses on books published from 1950 onward?
-
-**3.** When people tell their own stories about the same animals, how do their pronoun choices compare with those in the books?
 
 ## Why This Matters
 
