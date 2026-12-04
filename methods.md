@@ -89,7 +89,7 @@ In accordance with course methodology standards, our project team discloses the 
 
 10. Lambdin, Jennifer R., et al. “The Animal = Male Hypothesis: Children’s and Adults’ Beliefs About the Sex of Non-Sex-Specific Stuffed Animals.” *Sex Roles*, vol. 48, nos. 11-12, June 2003, pp. 471-82, https://doi.org/10.1023/A:1023567010708.
 
-11.Lee, Jackie F. K., and Andy C. O. Chin. “Are Females and Males Equitably Represented? A Study of Early Readers.” *Linguistics and Education*, vol. 49, Feb. 2019, pp. 52-61, https://doi.org/10.1016/j.linged.2018.12.003.
+11. Lee, Jackie F. K., and Andy C. O. Chin. “Are Females and Males Equitably Represented? A Study of Early Readers.” *Linguistics and Education*, vol. 49, Feb. 2019, pp. 52-61, https://doi.org/10.1016/j.linged.2018.12.003.
 
 12. Lindsay, Jennifer. “Male Default: When Images of Neutral Characters from Picture Books Are Not So Neutral.” *Gender Issues*, vol. 40, no. 1, Mar. 2023, pp. 119-43, https://doi.org/10.1007/s12147-022-09309-7.
 
