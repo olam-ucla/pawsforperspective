@@ -5,7 +5,7 @@ title: About the Team
 
 # About the Team
 
-## Olive
+## Olive Lam
 
 <img src="{{ '/images/IMG_4241.jpeg' | relative_url }}" alt="Olive" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
@@ -19,7 +19,7 @@ Olive is a second-year Statistics & Data Science major with a Film minor. She is
 Her primary role is coordinating the project, organizing team responsibilities, and overseeing the overall research process.
 
 
-## Spoorthi
+## Spoorthi Saranu
 
 <img src="{{ '/images/IMG_0925.jpeg' | relative_url }}" alt="Spoorthi" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
@@ -34,7 +34,7 @@ from Charlotte, North Carolina, and loves kombucha.
 Her primary role is working with the dataset and supporting the data organization and analytical process.
 
 
-## Madison
+## Madison Rebaud
 
 <img src="{{ '/images/IMG_4095.jpeg' | relative_url }}" alt="Madison" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
@@ -49,7 +49,7 @@ enjoys getting lost in museums.
 Her primary role is contributing to the visual design and presentation of the website.
 
 
-## Anika
+## Anika Chatradhi
 
 <img src="{{ '/images/Updated headshot.jpg' | relative_url }}" alt="Anika" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
@@ -62,7 +62,7 @@ with a History minor. She is from San Jose, California.
 
 Her primary role is developing the visualizations that communicate the project's findings.
 
-## Murad
+## Murad Cajee
 
 <img src="{{ '/images/murad.jpg' | relative_url }}" alt="Murad" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
@@ -77,7 +77,7 @@ own creative business someday.
 
 His primary role is developing and organizing the written content that supports the project's argument.
 
-## Vivienne
+## Vivienne Alandy
 
 <img src="{{ '/images/IMG_0119.JPG' | relative_url }}" alt="Vivienne" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
