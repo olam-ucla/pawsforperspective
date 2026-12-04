@@ -3,7 +3,20 @@ layout: default
 title: Data Critique
 ---
 
-# Data Critique
+<div class="chapter-banner" style="background-image:url('{{ '/images/collage/pge.webp' | relative_url }}')">
+  <span class="chapter-kicker">DATA CRITIQUE</span>
+  <h1>Data Critique</h1>
+  <p>What our data can show, what it leaves out, and why that matters.</p>
+  <div class="chapter-jumps">
+    <a href="#overview">Overview</a>
+    <a href="#1-selection-and-representation-bias">Selection Bias</a>
+    <a href="#2-gender-classification-and-pronouns">Pronouns</a>
+    <a href="#3-historical-and-geographic-limitations">History &amp; Geography</a>
+    <a href="#4-data-structure-and-sample-size">Sample Size</a>
+    <a href="#5-missing-information-and-context">Missing Context</a>
+    <a href="#conclusion">Conclusion</a>
+  </div>
+</div>
 
 ## Overview
 
