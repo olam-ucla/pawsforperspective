@@ -1,23 +1,11 @@
-<link rel="stylesheet" href="{{ '/assets/css/project.css' | relative_url }}">
-<style>
-  /* Match the original card look: no underline, regular-weight titles */
-  .explore-card h3 { font-weight: 400; font-size: 1.25rem; margin: 0 0 12px; }
-  .explore-card p { margin: 0 0 14px; color: #5c6670; }
-  .main-content .explore-card a { text-decoration: none; color: #607b67; font-weight: bold; }
-  .main-content .explore-card a:hover { text-decoration: underline; }
-  .explore-card { position: relative; }
-  .explore-card a::after { content: ""; position: absolute; inset: 0; }
-  .explore-card:hover { background: #eceee8; }
-</style>
+---
+layout: default
+title: The Narrative
+---
 
 # The Narrative
 
 ## The Gender Behind the Animal
-
-<figure class="wrap-right">
-  <img src="{{ '/images/llama.jpeg' | relative_url }}" alt="Llama Llama from Llama Llama Red Pajama">
-  <figcaption>Llama Llama Red Pajama</figcaption>
-</figure>
 
 A talking bear can wear clothes, go to school, and have an entire personality invented for it. Someone also decides whether to call that bear “he” or “she.” If you pictured the bear as a boy, try the same sentence with a cat. Did anything change?
 
@@ -27,7 +15,9 @@ Paws for Perspective starts with that distinction between the words on the page 
 
 ---
 
-## Explore the Research
+{% include pronoun-lab.html %}
+
+#### Explore the Research
 
 <div class="explore-grid">
 
@@ -37,32 +27,37 @@ Paws for Perspective starts with that distinction between the words on the page 
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/species.html' | relative_url }}">02. Species &amp; Gender</a></h3>
+    <h3><a href="{{ '/narrative/dataset.html' | relative_url }}">02. The Dataset</a></h3>
+    <p>What information are we analyzing?</p>
+  </div>
+
+  <div class="explore-card">
+    <h3><a href="{{ '/narrative/species.html' | relative_url }}">03. Species &amp; Gender</a></h3>
     <p>Does an animal's species influence its assigned pronouns?</p>
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/categories.html' | relative_url }}">03. Animal Categories</a></h3>
+    <h3><a href="{{ '/narrative/categories.html' | relative_url }}">04. Animal Categories</a></h3>
     <p>How does gender representation vary across ecological classifications?</p>
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/history.html' | relative_url }}">04. Historical Trends</a></h3>
+    <h3><a href="{{ '/narrative/history.html' | relative_url }}">05. Historical Trends</a></h3>
     <p>Has animal gender representation changed over time?</p>
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/geography.html' | relative_url }}">05. Publishing Geography</a></h3>
+    <h3><a href="{{ '/narrative/geography.html' | relative_url }}">06. Publishing Geography</a></h3>
     <p>Where are the publishers behind these books located?</p>
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/readers.html' | relative_url }}">06. Reader Perceptions</a></h3>
+    <h3><a href="{{ '/narrative/readers.html' | relative_url }}">07. Reader Perceptions</a></h3>
     <p>How do people assign gender to animals?</p>
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/conclusion.html' | relative_url }}">07. Conclusion</a></h3>
+    <h3><a href="{{ '/narrative/conclusion.html' | relative_url }}">08. Conclusion</a></h3>
     <p>What do these patterns ultimately tell us?</p>
   </div>
 
