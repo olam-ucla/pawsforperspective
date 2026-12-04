@@ -30,7 +30,7 @@
     <main id="content" class="main-content" role="main">
       {{ content }}
       {% include page-nav.html %}
-      {% include inspired-by-2.html %}
+      {% if page.url == '/' %}{% include inspired-by-2.html %}{% endif %}
 
       <footer class="site-footer">
         {{ site.title }} · DGTHUM 101
@@ -48,6 +48,17 @@
       }, { threshold: 0.12 });
       els.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
     }
+  </script>
+  <script>
+    /* Menu: only one dropdown open at a time; close it when clicking elsewhere */
+    document.querySelectorAll('.nav-dropdown').forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        if (d.open) document.querySelectorAll('.nav-dropdown').forEach(function (o) { if (o !== d) o.open = false; });
+      });
+    });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.nav-dropdown')) document.querySelectorAll('.nav-dropdown[open]').forEach(function (o) { o.open = false; });
+    });
   </script>
 </body>
 </html>
