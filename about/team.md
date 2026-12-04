@@ -125,8 +125,7 @@ In accordance with course methodology standards, our project team discloses the 
 We would like to thank our instructor, **Dr. Wendy Kurtz**, and teaching
 assistant, **Pietro Santachiara**, in *Introduction to Digital Humanities 101* for their guidance throughout the quarter. We also acknowledge the UCLA Digital Humanities program for providing the academic platform to present this work.
 
-We are also grateful to *The Pudding* and *Polygraph* for
-making their *Bears Will Be Boys* research and datasets available to the public.
+We are also grateful to _The Pudding_ for publishing _Bears Will Be Boys_ and making its datasets publicly available.
 
 Finally, we would like to acknowledge the researchers,
 writers, and scholars whose work informed our understanding
