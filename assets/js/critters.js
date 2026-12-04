@@ -39,10 +39,12 @@
       '<ellipse cx="40" cy="42" rx="4" ry="3" fill="' + INK + '"/>' +
       '<path d="M22 52 h36 q0 14 -18 14 q-18 0 -18 -14 Z" fill="#fff" ' + S + '/><ellipse cx="40" cy="52" rx="18" ry="4" fill="#ffe0a0" ' + S + '/>' +
       '<path d="M62 46 L76 40" ' + L + ' stroke-width="3"/><ellipse cx="62" cy="47" rx="4" ry="2.5" fill="#fff" ' + S + '/>',
-    gingerbread: '<ellipse cx="10" cy="54" rx="9" ry="6" transform="rotate(-25 10 54)" fill="#c98a4b" ' + S + '/><ellipse cx="70" cy="54" rx="9" ry="6" transform="rotate(25 70 54)" fill="#c98a4b" ' + S + '/>' +
-      '<circle cx="40" cy="38" r="25" fill="#c98a4b" ' + S + '/><path d="M18 28 Q20 14 32 12 Q40 8 48 12 Q60 14 62 28" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 6"/>' +
-      eyes(34, 9, 3) + '<circle cx="24" cy="42" r="4" fill="#ff52b4" opacity=".7"/><circle cx="56" cy="42" r="4" fill="#ff52b4" opacity=".7"/>' +
-      '<path d="M28 46 Q40 58 52 46" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="40" cy="62" r="3.5" fill="#d00074" ' + S + '/>',
+    hare: '<ellipse cx="26" cy="16" rx="7" ry="17" fill="#e8d2b0" ' + S + '/><ellipse cx="54" cy="16" rx="7" ry="17" fill="#e8d2b0" ' + S + '/>' +
+      '<ellipse cx="26" cy="18" rx="3" ry="10" fill="#ff52b4"/><ellipse cx="54" cy="18" rx="3" ry="10" fill="#ff52b4"/>' +
+      '<circle cx="40" cy="44" r="22" fill="#e8d2b0" ' + S + '/>' + eyes(43, 9) +
+      '<path d="M30 39 L38 41 M50 39 L42 41" ' + L + ' stroke-width="2.2"/>' +
+      '<path d="M18 36 Q40 26 62 36" fill="none" stroke="#0078bf" stroke-width="5" stroke-linecap="round"/>' +
+      '<ellipse cx="40" cy="50" rx="3.5" ry="2.5" fill="#ff52b4"/><path d="M31 55 Q42 62 51 52" ' + L + ' stroke-width="2.2"/>',
     grincat: '<polygon points="14,30 16,4 38,22" fill="#8a5cd0" ' + S + '/><polygon points="66,30 64,4 42,22" fill="#8a5cd0" ' + S + '/>' +
       '<ellipse cx="40" cy="42" rx="28" ry="22" fill="#8a5cd0" ' + S + '/><path d="M32 22 v7 M40 20 v8 M48 22 v7" ' + L + ' stroke-width="2.2" opacity=".6"/>' +
       '<circle cx="29" cy="37" r="5.5" fill="#ffe800" ' + S + '/><circle cx="51" cy="37" r="5.5" fill="#ffe800" ' + S + '/>' +
@@ -74,13 +76,13 @@
       '<circle cx="40" cy="36" r="16" fill="#a8c256" ' + S + '/>' + eyes(33, 6) + '<path d="M33 41 Q40 47 47 41" ' + L + ' stroke-width="2"/>' +
       '<path d="M25 28 Q40 20 55 28" fill="none" stroke="#d00074" stroke-width="5" stroke-linecap="round"/>'
   };
-  var NAMES = ['puss', 'duckling', 'wolf', 'goldibear', 'gingerbread', 'grincat', 'pig3', 'hen', 'frogprince', 'cricket', 'goat', 'tortoise'];
+  var NAMES = ['puss', 'duckling', 'wolf', 'goldibear', 'hare', 'grincat', 'pig3', 'hen', 'frogprince', 'cricket', 'goat', 'tortoise'];
   /* Real counts from our dataset: [he/him, she/her, it] for the ten most frequent species */
   var DATA = {
     bear: [59, 36, 0], rabbit: [47, 22, 1], mouse: [35, 22, 0], cat: [28, 26, 3], pig: [28, 17, 0],
     dog: [33, 8, 0], bird: [16, 19, 2], fox: [17, 2, 0], elephant: [15, 3, 1], dinosaur: [13, 6, 0]
   };
-  var SPECIES = { puss: 'cat', duckling: 'bird', goldibear: 'bear', pig3: 'pig' };
+  var SPECIES = { puss: 'cat', duckling: 'bird', goldibear: 'bear', pig3: 'pig', hare: 'rabbit' };
   function stat(name) {
     var sp = SPECIES[name]; if (!sp) return null;
     var d = DATA[sp], t = d[0] + d[1] + d[2];
@@ -89,7 +91,7 @@
   }
   var LINES = {
     puss: 'Puss in Boots: clever and well-heeled.', duckling: 'The Ugly Duckling: just wait.', wolf: 'Big Bad Wolf: huff, puff, pronoun.',
-    goldibear: 'Goldilocks’ bear: just right!', gingerbread: 'Run, run, as fast as you can!', grincat: 'Wonderland grin: we’re all mad here.',
+    goldibear: 'Goldilocks’ bear: just right!', hare: 'The Hare: gone before you blink.', grincat: 'Wonderland grin: we’re all mad here.',
     pig3: 'Three Little Pigs: brick by brick.', hen: 'Little Red Hen: who will help?', frogprince: 'The Frog Prince: a royal ribbit.',
     cricket: 'Pinocchio’s cricket: listen up!', goat: 'Billy Goats Gruff: trip-trap!', tortoise: 'Slow and steady wins.'
   };
