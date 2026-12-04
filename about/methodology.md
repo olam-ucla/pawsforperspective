@@ -1,6 +1,16 @@
 
 
-# Methodology
+<div class="chapter-banner" style="background-image:url('{{ '/images/collage/curious_george.jpeg' | relative_url }}')">
+  <span class="chapter-kicker">ABOUT &amp; METHODOLOGY</span>
+  <h1>Methodology</h1>
+  <p>How we found, shaped, and presented our data.</p>
+  <div class="chapter-jumps">
+    <a href="#our-mission">Our Mission</a>
+    <a href="#1-sources-where-does-our-data-come-from">1. Sources</a>
+    <a href="#2-processing-how-did-we-work-with-the-data">2. Processing</a>
+    <a href="#3-presentation-how-do-we-communicate-our-findings">3. Presentation</a>
+  </div>
+</div>
 
 ## Our Mission
 
