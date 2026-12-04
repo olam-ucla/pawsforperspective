@@ -4,9 +4,15 @@ title: About the Team
 ---
 
 <style>
-.linkedin-icon {
+.main-content a.linkedin-icon,
+.main-content a.linkedin-icon:hover,
+.main-content a.linkedin-icon:focus {
   display: inline-block;
+  background: transparent !important;
+  background-image: none !important;
   text-decoration: none !important;
+  box-shadow: none !important;
+  border: none !important;
 }
 
 .linkedin-icon img {
@@ -15,12 +21,18 @@ title: About the Team
   border: none !important;
   border-radius: 0 !important;
   box-shadow: none !important;
+  background: transparent !important;
   filter: invert(29%) sepia(98%) saturate(1466%) hue-rotate(180deg) brightness(90%) contrast(96%);
   transition: transform 0.2s ease;
 }
 
 .linkedin-icon:hover img {
-  transform: scale(1.1);
+  transform: scale(1.2);
+}
+
+.linkedin-icon::before,
+.linkedin-icon::after {
+  display: none !important;
 }
 </style>
 
