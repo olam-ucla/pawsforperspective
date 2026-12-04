@@ -3,7 +3,17 @@ layout: default
 title: Animal Categories
 ---
 
-# Animal Categories
+<div class="chapter-banner" style="background-image:url('{{ '/images/collage/rainbow_fish.jpeg' | relative_url }}')">
+  <span class="chapter-kicker">CHAPTER 03</span>
+  <h1>Animal Categories</h1>
+  <p>How does gender representation vary across ecological classifications? In this section, we cover:</p>
+  <div class="chapter-jumps">
+    <a href="#predators-prey-and-the-male-default">Predators &amp; Prey</a>
+    <a href="#methodology-classifying-animal-roles">Classifying Animal Roles</a>
+    <a href="#what-does-the-data-show">What the Data Shows</a>
+    <a href="#interpretation">Interpretation</a>
+  </div>
+</div>
 
 ## Predators, Prey, and the Male Default
 
