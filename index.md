@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Narrative
+title: Home
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
