@@ -46,15 +46,11 @@ Figures 3 and 4 zoom out. The first groups animals into broad biological classes
 
 
 ## Key Findings
-**The male default appears across most animal species.**
+**The male default appears across most animal species, except birds.**
 
 Across the ten most frequently represented species, “he/him” is more common than “she/her” in nine. The imbalance is particularly pronounced among foxes (89.47%), dogs (80.49%), and elephants (78.95%). Birds are the exception, with female characters representing 51.35% compared to 43.24% male characters.
 
 This suggests that the male default is widespread but not universal. Comparing individual species reveals where the imbalance is strongest and where it begins to break down.
-
-**Birds stand apart from other animal groups.**
-
-When species are combined into broader biological classes, birds remain the closest to an even distribution. Fish and marine mammals, land mammals, insects and invertebrates, and reptiles, amphibians, and dinosaurs all show stronger male representation.
 
 **Size does not appear to explain much of the variation.**
 
@@ -71,10 +67,8 @@ Our findings reveal a widespread masculine default in children's animal literatu
 
 Jennifer Lambdin and her coauthors describe this tendency as the “Animal = Male Hypothesis.” They found that both children and adults were more likely to assume gender-neutral stuffed animals were male (471–82). Similarly, Judy DeLoache and her coauthors found that mothers frequently referred to gender-neutral bears as boys (163–78). Jennifer Lindsay found that people also tended to interpret visually neutral picture-book characters as male, even when illustrations provided no clear gender information (119–43).
 
-Together, these studies suggest that the male imbalance in children's books may reflect more than individual authors' decisions. Readers may already approach unfamiliar or ungendered animals with an expectation that they are male.
+Together, these studies suggest that the male imbalance in children's books may reflect more than individual authors' decisions. Readers already approach unfamiliar or ungendered animals with an expectation that they are male.
 
-Research also suggests that this imbalance is particularly pronounced among animal characters. Janice McCabe and her colleagues found that male characters were especially overrepresented among animal protagonists in twentieth-century children's books (197–226). Jackie F. K. Lee and Andy C. O. Chin similarly found that although human characters in early readers were relatively balanced, animal characters were disproportionately male (52–61). Our analysis builds on this scholarship by showing that the imbalance differs across species: foxes, dogs, and elephants are particularly male-dominated, while birds follow a different pattern.
+Our analysis has shown that the pronoun imbalance differs across species: foxes, dogs, and elephants are particularly male-dominated, while birds follow a different pattern. But why might birds be different? Cultural associations surrounding animals may influence how authors and readers imagine them. Martje Wijers and Anna Mihlic found that cultural stereotypes and individual character traits can influence gender assignment in translated children's literature (84–99). Birds may therefore be associated with feminine qualities in certain stories, while other species are more commonly imagined as masculine. However, these remain possible explanations. Our dataset records pronouns, not authors' intentions or the cultural associations behind their choices.
 
-Why might birds be different? Cultural associations surrounding animals may influence how authors and readers imagine them. Martje Wijers and Anna Mihlic found that cultural stereotypes and individual character traits can influence gender assignment in translated children's literature (84–99). Birds may therefore be associated with feminine qualities in certain stories, while other species are more commonly imagined as masculine. However, these remain possible explanations. Our dataset records pronouns, not authors' intentions or the cultural associations behind their choices.
-
-Finally, being assigned a gender does not necessarily mean being represented equitably. A higher share of female pronouns does not tell us whether female characters are independent, complex, or free from traditional stereotypes. Our visualizations reveal who gets called “he,” “she,” or “it,” but not the full stories those characters inhabit.
+Finally, being assigned a gender does not necessarily mean being represented equitably. A higher share of female pronouns does not tell us whether said female characters are affected by traditional stereotypes. Our visualizations tell us about who gets called “he,” “she,” or “it,” but not the full stories of those characters.
