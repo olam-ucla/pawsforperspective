@@ -1,0 +1,24 @@
+{% assign order = "/|/narrative/|/narrative/introduction.html|/narrative/species.html|/narrative/categories.html|/narrative/history.html|/narrative/geography.html|/narrative/readers.html|/narrative/conclusion.html" | split: "|" %}
+{% assign names = "Home|Narrative Overview|Introduction|Species & Gender|Animal Categories|Historical Trends|Publishing Geography|Reader Perceptions|Conclusion" | split: "|" %}
+
+{% assign current = nil %}
+{% for u in order %}
+  {% if u == page.url %}{% assign current = forloop.index0 %}{% endif %}
+{% endfor %}
+
+{% if current != nil %}
+  {% assign prev = current | minus: 1 %}
+  {% assign next = current | plus: 1 %}
+  <nav class="page-nav" aria-label="Page navigation">
+    {% if current > 0 %}
+      <a class="page-nav-prev" href="{{ order[prev] | relative_url }}">
+        <span>← Previous</span>{{ names[prev] }}
+      </a>
+    {% endif %}
+    {% if next < order.size %}
+      <a class="page-nav-next" href="{{ order[next] | relative_url }}">
+        <span>Next →</span>{{ names[next] }}
+      </a>
+    {% endif %}
+  </nav>
+{% endif %}
