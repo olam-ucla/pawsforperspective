@@ -19,7 +19,7 @@ Figure 1 compares pronoun representation across the ten most frequent animal cat
 
 While Figure 1 compares percentages, Figure 2 illustrates the relationships between animal species and the pronouns used to describe them.
 
-<iframe src="{{ '/animal-pronouns-network.html' | relative_url }}" width="100%" height="720" style="border:none;" title="Interactive Network of Animal Species and Pronouns"></iframe>
+<iframe src="{{ '/animals-pronouns-network.html' | relative_url }}" width="100%" height="720" style="border:none;" title="Interactive Network of Animal Species and Pronouns"></iframe>
 
 *Figure 2: Relationships Between Animal Species and Gender in Children’s Books. The network connects the ten most frequently represented animal categories to “he/him,” “she/her,” and “it.” Most species connect to both gendered pronouns, while fewer connect to the gender-neutral “it."*
 
