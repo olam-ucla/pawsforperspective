@@ -36,37 +36,32 @@ Paws for Perspective starts with that distinction between the words on the page 
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/dataset.html' | relative_url }}">02. The Dataset</a></h3>
-    <p>What information are we analyzing?</p>
-  </div>
-
-  <div class="explore-card">
-    <h3><a href="{{ '/narrative/species.html' | relative_url }}">03. Species &amp; Gender</a></h3>
+    <h3><a href="{{ '/narrative/species.html' | relative_url }}">02. Species &amp; Gender</a></h3>
     <p>Does an animal's species influence its assigned pronouns?</p>
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/categories.html' | relative_url }}">04. Animal Categories</a></h3>
+    <h3><a href="{{ '/narrative/categories.html' | relative_url }}">03. Animal Categories</a></h3>
     <p>How does gender representation vary across ecological classifications?</p>
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/history.html' | relative_url }}">05. Historical Trends</a></h3>
+    <h3><a href="{{ '/narrative/history.html' | relative_url }}">04. Historical Trends</a></h3>
     <p>Has animal gender representation changed over time?</p>
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/geography.html' | relative_url }}">06. Publishing Geography</a></h3>
+    <h3><a href="{{ '/narrative/geography.html' | relative_url }}">05. Publishing Geography</a></h3>
     <p>Where are the publishers behind these books located?</p>
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/readers.html' | relative_url }}">07. Reader Perceptions</a></h3>
+    <h3><a href="{{ '/narrative/readers.html' | relative_url }}">06. Reader Perceptions</a></h3>
     <p>How do people assign gender to animals?</p>
   </div>
 
   <div class="explore-card">
-    <h3><a href="{{ '/narrative/conclusion.html' | relative_url }}">08. Conclusion</a></h3>
+    <h3><a href="{{ '/narrative/conclusion.html' | relative_url }}">07. Conclusion</a></h3>
     <p>What do these patterns ultimately tell us?</p>
   </div>
 
