@@ -9,7 +9,7 @@ title: Home
   <p>A Digital Humanities project on the pronouns given to animal characters in children's books.</p>
   <div class="chapter-jumps">
     <a href="{{ '/narrative/' | relative_url }}">Start the Narrative</a>
-    <a href="#our-research-question">Our Research Question</a>
+    <a href="#our-research-question">Our Research Questions</a>
     <a href="#what-we-investigate">What We Investigate</a>
   </div>
 </div>
