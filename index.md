@@ -9,7 +9,8 @@ title: Home
   <p>A Digital Humanities project on the pronouns given to animal characters in children's books.</p>
   <div class="chapter-jumps">
     <a href="{{ '/narrative/' | relative_url }}">Start the Narrative</a>
-    <a href="#our-research-question">Our Research Questions</a>
+    <a href="#our-research-questions">Our Research Questions</a>
+    <a href="#pronoun-lab">Try the Pronoun Lab</a>
     <a href="#what-we-investigate">What We Investigate</a>
   </div>
 </div>
@@ -24,6 +25,8 @@ title: Home
 When a children's book tells us that "the bear rubbed *his* eyes" or "the mouse tucked in *her* babies," it makes a choice that most readers never notice. *Paws for Perspective* looks at those choices. Using 841 animal characters from about 284 picture books published between 1697 and 2023, we ask which animals get called "he," which get called "she," and which are left as "it." We also look at whether these patterns depend on an animal's species, its role as predator or prey, the decade a book was published, and where its publisher is based.
 
 Children's books are often among the first places where we encounter stories about the world around us. Even when their characters are animals, these stories can communicate ideas about identity, gender, and social expectations.
+
+{% include pronoun-lab.html %}
 
 ## Our Research Questions
 
