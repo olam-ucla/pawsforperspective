@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+<head>
+  <meta charset="UTF-8">
+  {% seo %}
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;800;900&family=Work+Sans:ital,wght@0,400;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/riso.css' | relative_url }}">
+  <script src="{{ '/assets/js/critters.js' | relative_url }}" defer></script>
+</head>
+
+<body>
+  <a id="skip-to-content" href="#content">Skip to the content.</a>
+
+  <div class="page-grid">
+
+    <header class="masthead" role="banner">
+      <div class="masthead-top">
+        <span class="stamp">DGTHUM 101 · Digital Humanities Research</span>
+        {% if page.url != '/' %}<span class="kicker-label">{{ page.title }}</span>{% endif %}
+      </div>
+      {% if page.url == '/' %}
+      <h1 class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+      <p class="site-tagline">{{ site.description }}</p>
+      {% endif %}
+    </header>
+
+    {% include navigation.html %}
+
+    <main id="content" class="main-content" role="main">
+      {{ content }}
+
+      {% include inspired-by.html %}
+
+      <footer class="site-footer">
+        {{ site.title }} · DGTHUM 101
+      </footer>
+    </main>
+
+  </div>
+</body>
+</html>
