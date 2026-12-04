@@ -3,7 +3,17 @@ layout: default
 title: Publishing Geography
 ---
 
-# Publishing Geography
+<div class="chapter-banner" style="background-image:url('{{ '/images/collage/animal.jpeg' | relative_url }}')">
+  <span class="chapter-kicker">CHAPTER 05</span>
+  <h1>Publishing Geography</h1>
+  <p>Where are the publishers behind these books located? In this section, we cover:</p>
+  <div class="chapter-jumps">
+    <a href="#where-are-childrens-books-published">The Question</a>
+    <a href="#mapping-publisher-headquarters">The Map</a>
+    <a href="#key-findings">Key Findings</a>
+    <a href="#interpretation-and-limitations">Interpretation &amp; Limitations</a>
+  </div>
+</div>
 
 ## Where Are Children's Books Published?
 
