@@ -208,3 +208,11 @@ body{background-color:var(--background);background-image:var(--halftone);backgro
 .main-content .page-nav-next{margin-left:auto;align-items:flex-end;background:var(--yellow)!important;box-shadow:var(--offset-blue)!important}
 .main-content .page-nav-next span{color:var(--ink)}
 .main-content .page-nav a:hover{transform:translate(-2px,-3px);box-shadow:8px 8px 0 var(--blue)!important;background:var(--surface-yellow)}
+
+/* ---------- Layout fixes (Dec 4) ---------- */
+/* Text fills the whole width of the box, including beside pictures */
+.main-content>p,.main-content>ul,.main-content>ol,.inspired p{max-width:none}
+/* Center the tabs in the menu bar */
+.site-navigation{justify-content:center}
+/* Smaller picture sticker: add "small" to the figure's class */
+.wrap-right.small,.wrap-left.small{width:140px}
