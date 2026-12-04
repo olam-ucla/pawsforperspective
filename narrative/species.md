@@ -3,7 +3,17 @@ layout: default
 title: Species and Gender
 ---
 
-# Species and Gender
+<div class="chapter-banner" style="background-image:url('{{ '/images/raccoon.jpeg' | relative_url }}')">
+  <span class="chapter-kicker">CHAPTER 02</span>
+  <h1>Species and Gender</h1>
+  <p>Does an animal's species influence its assigned pronouns? In this section, we cover:</p>
+  <div class="chapter-jumps">
+    <a href="#does-species-influence-pronoun-representation">The Question</a>
+    <a href="#what-does-the-visualization-show">The Visualizations</a>
+    <a href="#key-findings">Key Findings</a>
+    <a href="#interpretation">Interpretation</a>
+  </div>
+</div>
 
 ## Does Species Influence Pronoun Representation?
 
