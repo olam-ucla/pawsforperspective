@@ -5,7 +5,7 @@ title: About the Team
 
 # About the Team
 
-## Olive Lam
+## Olivia Lam
 
 <img src="{{ '/images/IMG_4241.jpeg' | relative_url }}" alt="Olive" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
@@ -14,7 +14,7 @@ title: About the Team
 
 **Project Manager**
 
-Olive is a second-year Statistics & Data Science major with a Film minor. She is from Canada and enjoys sewing.
+Olivia is a second-year Statistics & Data Science major with a Film minor. She is from Canada and enjoys sewing.
 
 Her primary role is coordinating the project, organizing team responsibilities, and overseeing the overall research process.
 
