@@ -149,3 +149,57 @@ body{background-color:var(--background);background-image:var(--halftone);backgro
 @media (prefers-reduced-motion:reduce){
   *{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
+
+
+/* ---------- Chapter banner (Drone Wars style) ---------- */
+.chapter-banner{position:relative;margin:0 0 2.5rem;padding:5rem 2rem 4.5rem;text-align:center;color:#fff;
+  border:var(--ink-border);border-radius:.5rem;box-shadow:var(--offset-pink);
+  background-size:cover;background-position:center;background-attachment:fixed}
+.chapter-banner::before{content:"";position:absolute;inset:0;border-radius:inherit;
+  background:linear-gradient(rgba(0,74,120,.82),rgba(29,42,90,.88))}
+.chapter-banner>*{position:relative}
+.chapter-kicker{font-family:var(--font-label);font-size:.8rem;font-weight:700;letter-spacing:.12em;color:var(--yellow)}
+.main-content .chapter-banner h1{color:#fff;margin:.75rem 0;font-size:clamp(2.5rem,1.5rem + 4vw,4.75rem);text-shadow:4px 3px 0 var(--pink)}
+.chapter-banner p{margin:0 auto;max-width:46ch;color:#fff}
+.chapter-jumps{display:flex;flex-wrap:wrap;justify-content:center;gap:.85rem;margin-top:1.5rem}
+.main-content .chapter-jumps a{display:inline-flex;align-items:center;min-height:48px;padding:.4rem 1.4rem;
+  font-family:var(--font-label);font-size:.85rem;font-weight:700;text-transform:uppercase;color:var(--ink);
+  background:var(--yellow);border:var(--ink-border);border-radius:.4rem;box-shadow:4px 4px 0 var(--pink);
+  text-decoration:none;transition:transform .15s,box-shadow .15s}
+.main-content .chapter-jumps a:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--pink)}
+@media (max-width:700px),(hover:none){.chapter-banner{background-attachment:scroll}}
+
+/* ---------- Pictures: small tilted stickers, text wraps around ---------- */
+.wrap-right,.wrap-left{width:200px;margin:.25rem 0 1.25rem;padding:10px 10px 8px;border:var(--ink-border);
+  border-radius:.4rem;transition:transform .35s cubic-bezier(.34,1.56,.64,1),opacity .7s ease}
+.wrap-right{float:right;margin-left:2rem;background:var(--surface);box-shadow:var(--offset-pink);transform:rotate(2.5deg)}
+.wrap-left{float:left;margin-right:2rem;background:var(--surface-yellow);box-shadow:var(--offset-blue);transform:rotate(-3deg)}
+.wrap-right img,.wrap-left img{display:block;width:100%;height:auto;border-radius:3px}
+.wrap-right figcaption,.wrap-left figcaption{margin-top:.5rem;font-family:var(--font-label);font-size:.75rem;
+  font-weight:700;text-align:center;line-height:1.35;color:var(--ink)}
+.main-content .wrap-right:hover,.main-content .wrap-left:hover{transform:rotate(0) scale(1.04)}
+.main-content h2,.main-content hr,.page-nav{clear:both}
+@media (max-width:700px){
+  .wrap-right,.wrap-left{float:none;margin:0 auto 1.5rem;transform:none}
+}
+
+/* ---------- Fade up as you scroll ---------- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-visible{opacity:1;transform:none}
+.wrap-right.reveal{transform:rotate(2.5deg) translateY(28px)}
+.wrap-left.reveal{transform:rotate(-3deg) translateY(28px)}
+.wrap-right.reveal.is-visible{transform:rotate(2.5deg)}
+.wrap-left.reveal.is-visible{transform:rotate(-3deg)}
+@keyframes banner-in{from{opacity:0;transform:translateY(20px) scale(.97)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){.chapter-banner>*{animation:banner-in .9s ease-out both}}
+
+/* ---------- Next / Previous buttons ---------- */
+.page-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;margin-top:3rem;padding-top:1.75rem;border-top:var(--ink-border)}
+.main-content .page-nav a{display:flex;flex-direction:column;gap:2px;min-width:240px;padding:.9rem 1.4rem;
+  background:var(--surface);border:var(--ink-border);border-radius:.5rem;box-shadow:var(--offset-pink);
+  color:var(--ink);text-decoration:none;font-family:var(--font-headline);font-weight:800;font-size:1.2rem;
+  transition:transform .2s,box-shadow .2s}
+.main-content .page-nav a span{font-family:var(--font-label);font-size:.75rem;font-weight:700;letter-spacing:.08em;color:var(--magenta)}
+.main-content .page-nav-next{margin-left:auto;align-items:flex-end;background:var(--yellow)!important;box-shadow:var(--offset-blue)!important}
+.main-content .page-nav-next span{color:var(--ink)}
+.main-content .page-nav a:hover{transform:translate(-2px,-3px);box-shadow:8px 8px 0 var(--blue)!important;background:var(--surface-yellow)}
