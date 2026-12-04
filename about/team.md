@@ -51,7 +51,7 @@ title: About the Team
 <div class="chapter-banner" style="background-image:url('{{ '/images/collage/curious_george.jpeg' | relative_url }}')">
   <span class="chapter-kicker">ABOUT &amp; METHODOLOGY</span>
   <h1>About the Team</h1>
-  <p>Six UCLA students, one question about bears, cats, and pronouns.</p>
+  <p>About & Acknowledgements</p>
 </div>
 
 <div class="team-grid">
