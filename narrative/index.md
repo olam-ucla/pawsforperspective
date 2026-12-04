@@ -3,7 +3,16 @@ layout: default
 title: The Narrative
 ---
 
-# The Narrative
+<div class="chapter-banner" style="background-image:url('{{ '/images/collage/wild_things.jpg' | relative_url }}')">
+  <span class="chapter-kicker">THE NARRATIVE</span>
+  <h1>The Narrative</h1>
+  <p>Is “he” an equally good guess for a bear, a cat, and a duck? Start here.</p>
+  <div class="chapter-jumps">
+    <a href="#the-gender-behind-the-animal">The Gender Behind the Animal</a>
+    <a href="#pronoun-lab">Try the Pronoun Lab</a>
+    <a href="#explore-the-research">Explore the Research</a>
+  </div>
+</div>
 
 ## The Gender Behind the Animal
 
