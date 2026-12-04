@@ -148,6 +148,7 @@ body{background-color:var(--background);background-image:var(--halftone);backgro
 }
 @media (prefers-reduced-motion:reduce){
   *{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
 
   /* ==========================================================
    PAWS FOR PERSPECTIVE ADD-ONS: please don't delete.
@@ -207,4 +208,3 @@ body{background-color:var(--background);background-image:var(--halftone);backgro
 .main-content .page-nav-next{margin-left:auto;align-items:flex-end;background:var(--yellow)!important;box-shadow:var(--offset-blue)!important}
 .main-content .page-nav-next span{color:var(--ink)}
 .main-content .page-nav a:hover{transform:translate(-2px,-3px);box-shadow:8px 8px 0 var(--blue)!important;background:var(--surface-yellow)}
-}
