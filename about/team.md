@@ -115,7 +115,7 @@ title: About the Team
 # Gen-AI Use Disclosure
 
 In accordance with course methodology standards, our project team discloses the use of Generative AI tools during our research and web design workflow:
-* **Tableau Formatting & Visualization Assistance**: Our team utilized AI assistants specifically for technical, step-by-step guidance on adjusting chart formatting, troubleshooting calculation fields, and fine-tuning visual layout settings in Tableau.
+* **Tableau Formatting & Visualization Assistance**: Our team utilized AI assistants specifically for technical guidance on adjusting chart formatting, troubleshooting calculation fields, and fine-tuning visual layout settings in Tableau.
 * **Verification & Evaluation**: All AI-suggested software instructions were manually tested, evaluated, and adapted directly within Tableau by team members to ensure data accuracy and visual clarity before publishing.
 
 ---
