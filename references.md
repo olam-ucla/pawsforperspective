@@ -1,6 +1,13 @@
 
 
-# Annotated Bibliography
+# Annotated Bibliography<div class="chapter-banner" style="background-image:url('{{ '/images/collage/cat.jpg' | relative_url }}')">
+  <span class="chapter-kicker">SOURCES</span>
+  <h1>Annotated Bibliography</h1>
+  <p>The research behind Paws for Perspective, with a summary and critique of each source.</p>
+  <div class="chapter-jumps">
+    <a href="#sources">Jump to the Sources</a>
+  </div>
+</div>
 
 The research presented in *Paws for Perspective* builds on
 scholarship examining gender representation, children's
@@ -20,7 +27,7 @@ have discovered, but also how their work helps us
 understand the broader implications of gender representation
 in children's literature.
 
----
+<hr id="sources">
 
 
 1. Adam, Helen, and Laurie J. Harper. “Gender Equity in Early Childhood Picture Books: A Cross-Cultural Study of Frequently Read Picture Books in Early Childhood Classrooms in Australia and the United States.” *The Australian Educational Researcher*, vol. 50, no. 2, Dec. 2021, <https://doi.org/10.1007/s13384-021-00494-0>.
