@@ -218,16 +218,16 @@ Our project was developed collaboratively, with each
 team member contributing to different aspects of the
 research, analysis, and website.
 
-## Olive
+## Olivia Lam
 
 **Project Manager**
 
-Olive is a second-year Statistics & Data Science major with a Film
+Olivia is a second-year Statistics & Data Science major with a Film
 minor. She is from Canada and enjoys sewing.
 
 Her primary role is coordinating the project, organizing team responsibilities, and overseeing the overall research process.
 
-## Spoorthi
+## Spoorthi Saranu
 
 **Data Specialist**
 
@@ -237,7 +237,7 @@ from Charlotte, North Carolina, and loves kombucha.
 
 Her primary role is working with the dataset and supporting the data organization and analytical process.
 
-## Anika
+## Anika Chatradhi
 
 **Data Visualization Specialist**
 
@@ -246,7 +246,7 @@ with a History minor. She is from San Jose, California.
 
 Her primary role is developing the visualizations that communicate the project's findings.
 
-## Madison
+## Madison Rebaud
 
 **Web Designer**
 
@@ -256,7 +256,7 @@ enjoys getting lost in museums.
 
 Her primary role is contributing to the visual design and presentation of the website.
 
-## Murad
+## Murad Cajee
 
 **Content Developer**
 
@@ -267,7 +267,7 @@ own creative business someday.
 
 His primary role is developing and organizing the written content that supports the project's argument.
 
-## Vivienne
+## Vivienne Alandy
 
 **Editor**
 
