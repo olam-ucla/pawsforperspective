@@ -1,6 +1,4 @@
-
-
-# Annotated Bibliography<div class="chapter-banner" style="background-image:url('{{ '/images/collage/cat.jpg' | relative_url }}')">
+<div class="chapter-banner" style="background-image:url('{{ '/images/collage/cat.jpg' | relative_url }}')">
   <span class="chapter-kicker">SOURCES</span>
   <h1>Annotated Bibliography</h1>
   <p>The research behind Paws for Perspective, with a summary and critique of each source.</p>
