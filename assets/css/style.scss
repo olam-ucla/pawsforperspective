@@ -452,3 +452,34 @@ body {
     margin: 0 auto 1rem;
   }
 }
+/* ---------- Next / Previous buttons ---------- */
+.page-nav {
+  clear: both;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 3rem 0 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e0d9cf;
+}
+.page-nav a {
+  display: flex;
+  flex-direction: column;
+  max-width: 48%;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #d9dfd8;
+  border-radius: 8px;
+  background: #fff;
+  color: #354c42;
+  font-weight: 700;
+  text-decoration: none;
+}
+.page-nav a span {
+  font-size: 0.75rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #666;
+}
+.page-nav-next { margin-left: auto; text-align: right; }
+.page-nav a:hover { border-color: #9e4424; }
