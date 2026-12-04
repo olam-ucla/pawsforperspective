@@ -97,7 +97,7 @@ The banner shows covers from children's books featuring animal characters:
 [Curious George](https://www.amazon.com/Curious-George-Movie-Touch-Feel/dp/0618605878) ·
 [The Rainbow Fish](https://northsouth.com/books/rainbow-fish/) ·
 [Pete the Cat](https://www.etsy.com/listing/1220693719/pete-the-cat-decal-its-all-good-pete-the) ·
-[Little Critter]([https://movies.disney.com/zootopia](https://www.goodreads.com/topic/show/22341635-classic-children-s-picture-book-with-a-family-of-brown-grey-hairy-anim))
+[Little Critter](https://www.goodreads.com/topic/show/22341635-classic-children-s-picture-book-with-a-family-of-brown-grey-hairy-anim)
 
 </section>
 
