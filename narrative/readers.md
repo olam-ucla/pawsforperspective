@@ -17,7 +17,7 @@ title: Reader Perceptions
 
 ## How Do Readers Perceive Animal Characters?
 
-<figure class="wrap-right">
+<figure class="wrap-right small">
   <img src="{{ '/images/raccoon.jpeg' | relative_url }}" alt="The raccoon from The Kissing Hand">
   <figcaption>The Kissing Hand</figcaption>
 </figure>
