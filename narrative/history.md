@@ -3,7 +3,14 @@ layout: default
 title: Historical Trends
 ---
 
-# Historical Trends
+<div class="chapter-banner" style="background-image:url('{{ '/images/collage/charlottes_web.jpg' | relative_url }}')">
+  <span class="chapter-kicker">CHAPTER 04</span>
+  <h1>Historical Trends</h1>
+  <p>Has animal gender representation changed over time?</p>
+  <div class="chapter-jumps">
+    <a href="#how-has-representation-changed-over-time">See the Trends</a>
+  </div>
+</div>
 
 ## How Has Representation Changed Over Time?
 
