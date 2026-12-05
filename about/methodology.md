@@ -133,7 +133,7 @@ contain all of this geographic information.
 
 ### Counting and its Limits
 
-Our counting follows what Walsh and Horowitz call distant reading: we look for patterns and outliers across hundreds of characters, then return to close reading of particular books and studies to interpret them ("Distant Reading," 103). Counting has a limit they also describe: a computer counts the words on the page and cannot infer what is only implied ("How Computers Read Texts", 89). A survey story that says only "the bear" therefore has no recorded pronoun. For example, in *Figure 4* (Narrative: Species and Gender), distribution of pronouns according to animal size does not appear to explain much of the variation.
+Our counting follows what Walsh and Horowitz call distant reading: we look for patterns and outliers across hundreds of characters, then return to close reading of particular books and studies to interpret them ("Distant Reading," 103). Counting has a limit they also describe: a computer counts the words on the page and cannot infer what is only implied ("How Computers Read Texts", 89). A survey story that says only "the bear" therefore has no recorded pronoun. For example, in [*Figure 4* (Narrative: Species and Gender)]({{ '/narrative/species.html#what-does-the-visualization-show' | relative_url }}), distribution of pronouns according to animal size does not appear to explain much of the variation.
 
 ### Data limitations
 
@@ -173,7 +173,7 @@ We use network visualization to illustrate relationships
 between animal species and the pronouns associated with
 them.
 
-For *Figure 2* (Narrative: Species and Gender) we used a network because the question concerns relationships between species and pronouns. Weingart warns that networks can be applied to almost any data but should be used on far fewer projects, and that standard measures such as centrality were built for networks with one kind of node, so they do not carry their usual meaning when a network has two kinds ("Demystifying Networks"). Ours has two, species and pronouns, so we do not size nodes by centrality and use the network only to show which species connect to which pronouns. Weingart also notes that cutting edges to keep a network readable can add bias. Showing only the ten most frequent species is deceptive to the audience.
+For [*Figure 2* (Narrative: Species and Gender)]({{ '/narrative/species.html#what-does-the-visualization-show' | relative_url }}) we used a network because the question concerns relationships between species and pronouns. Weingart warns that networks can be applied to almost any data but should be used on far fewer projects, and that standard measures such as centrality were built for networks with one kind of node, so they do not carry their usual meaning when a network has two kinds ("Demystifying Networks"). Ours has two, species and pronouns, so we do not size nodes by centrality and use the network only to show which species connect to which pronouns. Weingart also notes that cutting edges to keep a network readable can add bias. Showing only the ten most frequent species is deceptive to the audience.
 
 **Spatial visualization**
 
