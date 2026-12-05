@@ -17,7 +17,7 @@ title: Introduction
 
 <figure class="wrap-right">
   <img src="{{ '/images/horton.jpeg' | relative_url }}" alt="Horton the elephant from Horton Hears a Who!">
-  <figcaption>Horton Hears a Who!</figcaption>
+  <figcaption>Horton Hears a Who! (Dr. Seuss, 1954)</figcaption>
 </figure>
 
 Janice McCabe and her colleagues offer one reason to start with animals. They examined 5,618 American children’s books across the twentieth century and found that male characters appeared in central roles about 1.6 times as often as female characters. The largest disparity was among animals (McCabe et al. 197, 209). That made us curious about what happens inside the category “animal.” A bookshelf full of stories about male wolves and female ducks could have equal numbers of each gender and still give a child a fairly predictable idea of who will show up when a story begins in the woods.
@@ -28,7 +28,7 @@ Our project draws on two datasets from Melanie Walsh’s “Bears Will Be Boys�
 
 <figure class="wrap-left">
   <img src="{{ '/images/croc.jpeg' | relative_url }}" alt="Lyle the crocodile from Lyle, Lyle, Crocodile">
-  <figcaption>Lyle, Lyle, Crocodile</figcaption>
+  <figcaption>Lyle, Lyle, Crocodile (Bernard Waber, 1965)</figcaption>
 </figure>
 
 Which books reach children also matters. Helen Adam and Laurie J. Harper examined picture books frequently read in eight early learning centers in Australia and the United States. Most of the books educators shared portrayed gender in traditional, stereotypical ways (453). Their study puts an ordinary classroom decision into perspective. Two books might sit next to each other for a whole school year, but the one a teacher reads aloud every Friday becomes far more familiar to that class. Our data tell us which characters appear in selected titles. How often a particular child heard those stories is a different question. [Read Adam and Harper’s study](https://link.springer.com/article/10.1007/s13384-021-00494-0).
