@@ -19,7 +19,7 @@ title: Reader Perceptions
 
 <figure class="wrap-right small">
   <img src="{{ '/images/raccoon.jpeg' | relative_url }}" alt="The raccoon from The Kissing Hand">
-  <figcaption>The Kissing Hand</figcaption>
+  <figcaption>The Kissing Hand (Audrey Penn; illus. Ruth E. Harper and Nancy M. Leak, 1993)</figcaption>
 </figure>
 
 Jennifer Lindsay asked 122 undergraduates to write stories based on illustrations of picture-book characters. When an image was intended to be neutral, participants were more likely to describe the character as male (Lindsay 119). That finding made us wonder what happens when even the illustration is gone. 
@@ -30,11 +30,15 @@ In The Pudding’s survey, an animal heads to the river. More than 1,300 respond
 
 ## Findings
 
-<iframe src="https://public.tableau.com/views/DigitalHumanities-FinalProjectCharts/Question1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="600" style="border: none;" allowfullscreen></iframe>
+<iframe title="Pronouns survey respondents used for animal characters, by respondent gender" src="https://public.tableau.com/views/DigitalHumanities-FinalProjectCharts/Question1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="600" style="border: none;" allowfullscreen></iframe>
+
+*Figure 9: Pronouns survey respondents used for the animal in their stories, by respondent gender. “He” is the most common choice in all three groups: 50.6% of women’s, 57.5% of men’s, and 46.9% of nonbinary respondents’ answers that included a pronoun. Data: Walsh, “Bears Will Be Boys,” The Pudding (survey). Chart: Paws for Perspective team (Tableau).*
 
 When we looked at what people called the animals in their stories, “he” came up most often in all three groups. Among responses with a recorded pronoun, “he” accounted for 50.6% of answers from women, 57.5% from men, and 46.9% from nonbinary respondents. For that last group, it helps to look at the actual counts. Of the 32 responses, 15 used “he” and 17 used “she,” “it,” or “they.” Just one more “he” response would have brought it to exactly half, a change of about three percentage points.
 
-<iframe src="https://public.tableau.com/views/TheSheGapPictureBooksImaginedStories/TheSheGap?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="600" style="border: none;" allowfullscreen></iframe>
+<iframe title="Share of she pronouns for seven animal groups in picture books versus survey stories" src="https://public.tableau.com/views/TheSheGapPictureBooksImaginedStories/TheSheGap?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="600" style="border: none;" allowfullscreen></iframe>
+
+*Figure 10: Share of “she” for seven animal groups in picture books published 1950–1999 and in survey stories, counting only “he” and “she.” “She” is less common in the survey for six of the seven groups; bears show the largest gap (41.3% in books vs. 19.7% in the survey). Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
 
 We also wanted to see how often the same kinds of animals were called “she” in picture books and in stories people made up for the survey. The graph connects each of the seven animal groups to both sources, using picture books published from 1950 to 1999. We counted only entries labeled “he” or “she,” so a thicker line means a larger share of those entries used “she.”
 
