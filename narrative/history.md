@@ -22,6 +22,8 @@ To evaluate these historical trends, our dataset sampled roughly 30 popular pict
 
 <iframe src="https://public.tableau.com/views/KidsBookAnimals/FemaleCharactersRepresentationStagnatedat31inthe21stCentury?:embed=yes&:showVizHome=no" width="100%" height="650" style="border:none;" title="Female Characters Representation Stagnated at 31% in the 21st Century"></iframe>
 
+*Figure 7: Shares of “she/her” and “he/him” characters by publication year, 1950 onward, shown as five-year rolling averages. “She/her” peaks at roughly 40–50% between the mid-1980s and mid-1990s, then levels off at about 30–35% after 2000. Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
+
 **Visualization Method**: We selected a **dual line chart** for this inquiry because time-series line graphs are ideal for tracking continuous longitudinal trends, rates of change, and historical progress over time. The chart plots the shares of characters labeled “she/her” and “he/him” across publication years from 1950 onward. A five-year rolling average smooths year-to-year variation. The figure displays trends for “she/her” and “he/him”; it doesn't display other pronoun categories. A vertical reference line at the year 2000 visually divides the chart between the 20th and 21st centuries.
 
 **Key Visual Findings**:
