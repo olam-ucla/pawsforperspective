@@ -27,6 +27,10 @@ This page is organized around three levels of a Digital Humanities project: **So
 
 Our primary research relies on the *Bears Will Be Boys* dataset created by researchers at *The Pudding* and *Polygraph*. The sample contains **841 animal character records** across approximately **284 popular picture books** spanning from pre-1950 classics through the 2020s, accompanied by a **1,300 participant reader survey**. To break this down, roughly **30 books per decade** were sampled through careful selection using Goodreads community tags and review counts, the *New York Times* Children's Picture Book Bestseller List, and Miami University's Children's Book Database.
 
+In our chosen dataset, a book dataset is paired with a reader survey, which lets us compare what authors wrote with what readers imagine. Trouillot argues that power enters history at the source, because making traces also makes silences (29). Our sources show this at two stages:
+1. The original researchers chose books through *Goodreads*, a bestseller list, and a university database, which is the making of an archive (26).
+2. They also recorded gender only through pronouns, so anything with an illustration, name, or action conveys left no trace. We discuss these silences in the Data Critique.
+
 We use two datasets from the project:
 
 - **`kids-book-animals.csv`**: Records of 841 animal characters
@@ -64,8 +68,9 @@ To preserve analytical consistency across decades of publication, strict methodo
 
 ## 2. Processing: How Did We Work With the Data?
 
-After identifying our sources, we organized and transformed
-the information to make comparisons possible.
+After identifying our sources, we organized and transformed the information to make comparisons possible.
+
+Before analysis we standardized the data, following Walsh and Horowitz's warning that results are only as good as the data behind them ("Problems with Data," 63). A computer cannot infer that two spellings refer to the same thing, so each species and publisher imprint needed one consistent label. For example, *Aladdin*, *Atheneum*, and *Margaret K. McElderry Books* share a New York address and were assigned to one city before mapping. Starting with manually inputting the publishing headquarters in Excel, the text file was connected to the **`kids-book-animals.csv`** file on Tableau Desktop.
 
 ### Organizing animal characters
 
@@ -126,6 +131,10 @@ This was an additional research decision made by our team.
 The original animal-character dataset does not directly
 contain all of this geographic information.
 
+### Counting and its Limits
+
+Our counting follows what Walsh and Horowitz call distant reading: we look for patterns and outliers across hundreds of characters, then return to close reading of particular books and studies to interpret them ("Distant Reading," 103). Counting has a limit they also describe: a computer counts the words on the page and cannot infer what is only implied ("How Computers Read Texts", 89). A survey story that says only "the bear" therefore has no recorded pronoun. For example, in *Figure 4* (Narrative: Species and Gender), distribution of pronouns according to animal size does not appear to explain much of the variation.
+
 ### Data limitations
 
 Throughout processing, we had to make decisions about
@@ -156,15 +165,21 @@ We use several digital tools and methods:
 
 We use Tableau to create interactive visualizations that help readers explore gender representation across species, animal categories, publication periods, and publishing geography. The visualizations presented on this site include bar charts, a time-series chart, and a chart comparing pronoun representation across animal role and size.
 
+Yau argues that choosing a chart starts with understanding how visual encodings represent data, and that every chart should answer the audience's "so what?" ("Foundational Visualization Skills"). We followed this by pairing each figure with a caption that states its finding in plain language, and by matching chart type to variable: a line chart for change over time and a heat map for role and size.
+
 **Palladio and network visualization**
 
 We use network visualization to illustrate relationships
 between animal species and the pronouns associated with
 them.
 
+For *Figure 2* (Narrative: Species and Gender) we used a network because the question concerns relationships between species and pronouns. Weingart warns that networks can be applied to almost any data but should be used on far fewer projects, and that standard measures such as centrality were built for networks with one kind of node, so they do not carry their usual meaning when a network has two kinds ("Demystifying Networks"). Ours has two, species and pronouns, so we do not size nodes by centrality and use the network only to show which species connect to which pronouns. Weingart also notes that cutting edges to keep a network readable can add bias. Showing only the ten most frequent species is deceptive to the audience.
+
 **Spatial visualization**
 
 We map publisher headquarters to examine the geographic concentration of the imprints represented in our research. The map shows that **69.2% of the imprints (81 out of 117)** are associated with New York City. It shows where those publishers are headquartered, but does not establish how editorial standards are set. Our interpretation draws on critical cartography, including the work of J. B. Harley and David Turnbull.
+
+
 
 **HTML, CSS, and GitHub Pages**
 
