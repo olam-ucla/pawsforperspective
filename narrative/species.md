@@ -25,7 +25,7 @@ Figure 1 compares pronoun representation across the ten most frequent animal cat
 
 <iframe src="https://public.tableau.com/views/GenderRepresentationofAnimalCharactersbySpeciesinChildrensBooks/Sheet1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Gender Representation of Animal Characters by Species in Children's Books"></iframe>
 
-*Figure 1: Gender Representation of Animal Characters by Species in Children’s Books. The graph compares the proportion of male, female, and nonbinary pronouns in different species. Male pronouns dominate most. Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
+*Figure 1: Gender Representation of Animal Characters by Species in Children’s Books. The graph compares the proportion of male, female, and gender neutral pronouns in different species. Male pronouns dominate most. Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
 
 While Figure 1 compares percentages, Figure 2 illustrates the relationships between animal species and the pronouns used to describe them.
 
