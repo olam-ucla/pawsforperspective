@@ -40,4 +40,4 @@ These findings expand upon preexisting research in children's media:
 
 As our time-series analysis demonstrates, a gender gap can shrink over select decades and yet remain stubbornly visible on the shelf today. [Read Casey and colleagues’ study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260566).
 
-While McCabe and colleagues documented persistent male dominance across 20th-century picture books, the analysis over time gives a better representation of the steady improvement in female representation that just comparing the two endpoints.
+While McCabe and colleagues documented persistent male dominance across 20th-century picture books, looking at every year rather than only the endpoints shows that progress was uneven. Female representation rose, peaked, and then leveled off.
