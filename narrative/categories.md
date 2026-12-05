@@ -47,7 +47,7 @@ The pattern partly resembles Wood's findings, but with an important distinction:
 To explore these differences further, we compared pronoun representation across combinations of animal role and size.
 
 <iframe src="https://public.tableau.com/views/pawsforperspective/Sheet2?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="500" style="border:none;" title="Share of She/Her Characters Across Combinations of Predator/Prey Role and Animal Size"></iframe>
-*Figure 6: Share of she/her characters by role and size. The lighter the cell, the higher the female share. Medium-sized predators are lowest (16%), and small omnivores or scavengers are highest (45%). Data: Walsh, “Bears Will Be Boys,” The Pudding; role and size categories assigned by our team. Chart: Paws for Perspective team (Tableau).*
+*Figure 6: Share of she/her characters by role and size. The darker the cell, the higher the female share. Data: Walsh, “Bears Will Be Boys,” The Pudding; role and size categories assigned by our team. Chart: Paws for Perspective team (Tableau).*
 
 Female representation ranges from 16% to 45% across these groups. Predators remain consistently male-dominated at every size, with female representation ranging from 16% to 27%. Small omnivores and scavengers have the highest female share (45%), while medium-sized predators have the lowest (16%). Among prey/herbivores, female representation also decreases with size, from 37% among the smallest animals to 24% among the largest.
 
