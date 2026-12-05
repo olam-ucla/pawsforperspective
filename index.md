@@ -91,13 +91,13 @@ The pictures on this site come from children's books featuring animal characters
 | Horton | *Horton Hears a Who!* by Dr. Seuss (1954) | Introduction |
 | Lyle | *Lyle, Lyle, Crocodile* by Bernard Waber (1965) | Introduction |
 | Chester the raccoon | *The Kissing Hand* by Audrey Penn, illustrated by Ruth E. Harper and Nancy M. Leak (1993) | Reader Perceptions; Species and Gender banner |
-| Wild Things | [*Where the Wild Things Are*](https://www.bbc.com/culture/article/20230522-where-the-wild-things-are-the-best-childrens-book-ever) by Maurice Sendak (1963) | Narrative Overview banner |
-| Rainbow Fish | [*The Rainbow Fish*](https://northsouth.com/books/rainbow-fish/) by Marcus Pfister (1992) | Animal Categories banner |
-| Wilbur and Charlotte | [*Charlotte's Web*](https://elmstreetbooks.com/book/9780063448155) by E. B. White, illustrated by Garth Williams (1952) | Historical Trends banner |
-| Little Critter | [*Little Critter*](https://www.goodreads.com/topic/show/22341635-classic-children-s-picture-book-with-a-family-of-brown-grey-hairy-anim) series by Mercer Mayer | Publishing Geography banner |
-| The caterpillar | [*The Very Hungry Caterpillar*](https://www.penguinrandomhouse.com/books/558496/all-about-the-very-hungry-caterpillar-by-eric-carle/) by Eric Carle (1969) | Conclusion banner |
+| Wild Things | *Where the Wild Things Are* by Maurice Sendak (1963) | Narrative Overview banner |
+| Rainbow Fish | *The Rainbow Fish* by Marcus Pfister (1992) | Animal Categories banner |
+| Wilbur and Charlotte | *Charlotte's Web* by E. B. White, illustrated by Garth Williams (1952) | Historical Trends banner |
+| Little Critter | *Little Critter* series by Mercer Mayer | Publishing Geography banner |
+| The caterpillar | *The Very Hungry Caterpillar* by Eric Carle (1969) | Conclusion banner |
 | The Pigeon, Elephant and Piggie | *Don't Let the Pigeon Drive the Bus!* and the *Elephant & Piggie* series by Mo Willems | Data Critique banner |
-| Curious George | [*Curious George Touch and Feel Book*](https://www.amazon.com/Curious-George-Movie-Touch-Feel/dp/0618605878), based on the characters by H. A. Rey and Margret Rey | Methodology and About the Team banners |
-| Pete the Cat | [*Pete the Cat*](https://www.etsy.com/listing/1220693719/pete-the-cat-decal-its-all-good-pete-the) by James Dean and Eric Litwin | Bibliography banner |
+| Curious George | *Curious George Touch and Feel Book*, based on the characters by H. A. Rey and Margret Rey | Methodology and About the Team banners |
+| Pete the Cat | *Pete the Cat* by James Dean and Eric Litwin | Bibliography banner |
 
 The peeking storybook characters around the site are original drawings by Madison Rebaud.
