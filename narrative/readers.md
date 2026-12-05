@@ -30,15 +30,16 @@ In The Pudding’s survey, an animal heads to the river. More than 1,300 respond
 
 ## Findings
 
-<!-- Embed the grouped bar chart of animal pronouns by respondent gender from the individual visualization assessment. -->
+<iframe src="https://public.tableau.com/views/DigitalHumanities-FinalProjectCharts/Question1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="600" style="border: none;" allowfullscreen></iframe>
 
 Among survey responses with a recorded pronoun, “he” was the most common choice in all three respondent groups shown. It accounted for 50.6% of responses from women, 57.5% from men, and 46.9% from nonbinary respondents. That last number is worth reading carefully. “He” came first even though more than half of those respondents, taken together, chose something else. The nonbinary group includes 32 usable responses, so a single different answer would move its percentage by about three points.
 
-<!-- Embed the network graph comparing the seven animal groups in books and survey stories. This is the additional digital component. -->
+<iframe src="https://public.tableau.com/views/TheSheGapPictureBooksImaginedStories/TheSheGap?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="600" style="border: none;" allowfullscreen></iframe>
 
 The network graph brings us back to the bear discussed at the beginning. Each animal connects to two sources, the published books from 1950 through 1999 and the survey stories. The thicker the connection, the larger the share called “she” among entries labeled either “he” or “she.” Here we ask a narrower question than we did in the bar chart. A response that calls the bear “it” has something to tell us about storytelling, even though it falls outside this particular comparison.
 
 Among the entries labeled either “he” or “she,” the share labeled “she” was lower in the survey than in the books for six of the seven animal groups. Bears showed the largest difference. That comparison gives us a better answer to our opening question than the survey total alone. Even when we keep the animal the same, how often it gets called “she” can change between a published book and a story someone makes up.
+
 <!-- Add the final percentages for bears in the two sources and name the animal that breaks the six-of-seven pattern. -->
 
 ## Interpretation
