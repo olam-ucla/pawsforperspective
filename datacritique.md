@@ -14,6 +14,7 @@ title: Data Critique
     <a href="#3-historical-and-geographic-limitations">History &amp; Geography</a>
     <a href="#4-data-structure-and-sample-size">Sample Size</a>
     <a href="#5-missing-information-and-context">Missing Context</a>
+    <a href="#7-ontology-how-our-categories-shape-what-we-see">Ontology</a>
     <a href="#conclusion">Conclusion</a>
   </div>
 </div>
