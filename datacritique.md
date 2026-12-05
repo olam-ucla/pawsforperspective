@@ -69,6 +69,9 @@ Other missing information includes book sales, library circulation, reader demog
 
 Throughout the quarter, our understanding of our dataset developed as we went beyond our initial data visualizations and interpreting our findings. We initially focused on identifying the differences in gender representation among animal species throughout the decades, our analysis revealed the importance of considering uneven sample sizes, the classification of characters, and even the sizes of the animal species themselves. Creating the geographic visualization also reveals the distinction between publisher headquarters and the cultural and geographic origins of children's literature. The scope of our conclusion has constantly been reconsidered as our research has revealed so many new patterns and possibilities from our data set that we didn't even consider in the first place.
 
+## Ontology: How Categories Shape What We See
+
+
 
 ## Conclusion
 
