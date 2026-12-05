@@ -62,7 +62,7 @@ title: About the Team
     <span class="team-role">Project Manager</span>
     <a class="linkedin-icon" href="https://www.linkedin.com/in/olivia-lam-6a056a259/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" alt="Olivia on LinkedIn"></a>
     <p>Olivia is a second-year Statistics & Data Science major with a Film minor. She is from Canada and enjoys sewing.</p>
-    <p>Her primary role is coordinating the project, organizing team responsibilities, and overseeing the overall research process. She also was in charge of debugging and adding features to the website.</p>
+    <p>Her primary role is coordinating the project, organizing team responsibilities, and overseeing the overall research process. She helped with debugging and adding features to the website.</p>
   </div>
 
   <div class="team-card">
