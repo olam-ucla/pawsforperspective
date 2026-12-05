@@ -25,7 +25,7 @@ Figure 1 compares pronoun representation across the ten most frequent animal cat
 
 <iframe src="https://public.tableau.com/views/GenderRepresentationofAnimalCharactersbySpeciesinChildrensBooks/Sheet1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Gender Representation of Animal Characters by Species in Children's Books"></iframe>
 
-*Figure 1: Gender Representation of Animal Characters by Species in Children’s Books. Male characters dominate most species, particularly foxes (89.47%), dogs (80.49%), and elephants (78.95%). Birds are the exception, with 51.35% female and 43.24% male representation. Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
+*Figure 1: Gender Representation of Animal Characters by Species in Children’s Books. The graph compares the proportion of male, female, and nonbinary pronouns in different species. Male pronouns dominate most. Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
 
 While Figure 1 compares percentages, Figure 2 illustrates the relationships between animal species and the pronouns used to describe them.
 
@@ -38,7 +38,7 @@ Figures 3 and 4 zoom out. The first groups animals into broad biological classes
 
 <iframe src="https://public.tableau.com/views/pawsforperspective2/Sheet12?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Groups"></iframe>
 
-*Figure 3: Pronouns by animal class. Fish and marine mammals, as well as reptiles, amphibians, and dinosaurs, have approximately 85% “he/him” representation. Birds come closest to parity. Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
+*Figure 3: Pronouns by animal class. Male pronouns dominate most. Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
 
 <iframe src="https://public.tableau.com/views/pawsforperspective3/Sheet13?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Character Sizes"></iframe>
 
