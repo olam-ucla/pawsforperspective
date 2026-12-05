@@ -29,9 +29,9 @@ Figure 1 compares pronoun representation across the ten most frequent animal cat
 
 While Figure 1 compares percentages, Figure 2 illustrates the relationships between animal species and the pronouns used to describe them.
 
-<iframe id="figure-2" src="{{ '/animals-pronouns-network.html' | relative_url }}" width="100%" height="720" style="border:none;" title="Interactive Network of Animal Species and Pronouns"></iframe>
+<iframe src="{{ '/animals-pronouns-network.html' | relative_url }}" width="100%" height="720" style="border:none;" title="Interactive Network of Animal Species and Pronouns"></iframe>
 
-*Figure 2: Relationships Between Animal Species and Gender in Children’s Books. The network connects the ten most frequently represented animal categories to “he/him,” “she/her,” and “it.” Most species connect to both gendered pronouns, while fewer connect to the gender-neutral “it.” Data: Walsh, “Bears Will Be Boys,” The Pudding. Network: Paws for Perspective team (vis-network).*
+*Figure 2: Relationships Between Animal Species and Gender in Children’s Books. The network connects the ten most frequently represented animal categories to “he/him,” “she/her,” and “it.” Most species connect to both gendered pronouns, while fewer connect to the gender-neutral “it." Data: Walsh, “Bears Will Be Boys,” The Pudding. Network: Paws for Perspective team (vis-network).*
 
 
 Figures 3 and 4 zoom out. The first groups animals into broad biological classes, and the second groups them by size.
@@ -40,7 +40,7 @@ Figures 3 and 4 zoom out. The first groups animals into broad biological classes
 
 *Figure 3: Pronouns by animal class. Male pronouns dominate most. Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
 
-<iframe id="figure-4" src="https://public.tableau.com/views/pawsforperspective3/Sheet13?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Character Sizes"></iframe>
+<iframe src="https://public.tableau.com/views/pawsforperspective3/Sheet13?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Character Sizes"></iframe>
 
 *Figure 4: Pronouns by animal size. “He/him” leads across all size categories, although the smallest animals have the lowest male share and the highest use of “it.” Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
 
@@ -54,4 +54,20 @@ This suggests that the male default is widespread but not universal. Comparing i
 
 **Size does not appear to explain much of the variation.**
 
-“He/him” remains the most common pronoun across tiny, small, medium, and large animals. Although medium-sized animals have a slightly higher male share, differences across size categories are not statistically significant in our analysis (p = 0.12). This
+“He/him” remains the most common pronoun across tiny, small, medium, and large animals. Although medium-sized animals have a slightly higher male share, differences across size categories are not statistically significant in our analysis (p = 0.12). This suggests that physical size alone does not explain how authors assign pronouns.
+
+**Gender-neutral pronouns are uncommon.**
+
+Across the species and categories examined, “it” is consistently the least-used pronoun. Even when an animal's gender is not obvious, authors generally choose “he/him” or “she/her” rather than leaving the character linguistically ungendered.
+
+## Interpretation
+
+Our findings reveal a widespread masculine default in children's animal literature, although its strength varies by species. This pattern reflects a tendency also identified in research on how people interpret animals whose gender is ambiguous.
+
+Jennifer Lambdin and her coauthors describe this tendency as the “Animal = Male Hypothesis.” They found that both children and adults were more likely to assume gender-neutral stuffed animals were male (471–82). Similarly, Judy DeLoache and her coauthors found that mothers frequently referred to gender-neutral bears as boys (163–78). Jennifer Lindsay found that people also tended to interpret visually neutral picture-book characters as male, even when illustrations provided no clear gender information (119–43).
+
+Together, these studies suggest that the male imbalance in children's books may reflect more than individual authors' decisions. Readers already approach unfamiliar or ungendered animals with an expectation that they are male.
+
+Our analysis has shown that the pronoun imbalance differs across species: foxes, dogs, and elephants are particularly male-dominated, while birds follow a different pattern. But why might birds be different? Cultural associations surrounding animals may influence how authors and readers imagine them. Martje Wijers and Anna Mihlic found that cultural stereotypes and individual character traits can influence gender assignment in translated children's literature (84–99). Birds may therefore be associated with feminine qualities in certain stories, while other species are more commonly imagined as masculine. However, these remain possible explanations. Our dataset records pronouns, not authors' intentions or the cultural associations behind their choices.
+
+Finally, being assigned a gender does not necessarily mean being represented equitably. A higher share of female pronouns does not tell us whether said female characters are affected by traditional stereotypes. Our visualizations tell us about who gets called “he,” “she,” or “it,” but not the full stories of those characters.
