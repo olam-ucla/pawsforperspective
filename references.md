@@ -1,3 +1,8 @@
+---
+layout: default
+title: Bibliography
+---
+
 <div class="chapter-banner" style="background-image:url('{{ '/images/collage/cat.jpg' | relative_url }}')">
   <span class="chapter-kicker">SOURCES</span>
   <h1>Annotated Bibliography</h1>
