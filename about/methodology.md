@@ -27,11 +27,11 @@ This page is organized around three levels of a Digital Humanities project: **So
 
 Our primary research relies on the *Bears Will Be Boys* dataset created by researchers at *The Pudding* and *Polygraph*. The sample contains **841 animal character records** across approximately **284 popular picture books** spanning from pre-1950 classics through the 2020s, accompanied by a **1,300 participant reader survey**. To break this down, roughly **30 books per decade** were sampled through careful selection using Goodreads community tags and review counts, the *New York Times* Children's Picture Book Bestseller List, and Miami University's Children's Book Database.
 
-In our chosen dataset, a book dataset is paired with a reader survey, which lets us compare what authors wrote with what readers imagine. Trouillot argues that power enters history at the source, because making traces also makes silences (29). Our sources show this at two stages:
+In our chosen dataset, a book dataset is paired with a reader survey, which lets us compare what authors wrote with what readers imagine. Trouillot argues that power enters history at the source, because making traces also makes silences (29). Our sources show this at **two stages**:
 1. The original researchers chose books through *Goodreads*, a bestseller list, and a university database, which is the making of an archive (26).
 2. They also recorded gender only through pronouns, so anything with an illustration, name, or action conveys left no trace. We discuss these silences in the Data Critique.
 
-We use two datasets from the project:
+**We use two datasets from the project:**
 
 - **`kids-book-animals.csv`**: Records of 841 animal characters
   appearing in children's books, including book title,
