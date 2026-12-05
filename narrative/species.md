@@ -55,7 +55,6 @@ This suggests that the male default is widespread but not universal. Comparing i
 **Size does not appear to explain much of the variation.**
 
 “He/him” remains the most common pronoun across tiny, small, medium, and large animals. Although medium-sized animals have a slightly higher male share, differences across size categories are not statistically significant in our analysis (p = 0.12). This suggests that physical size alone does not explain how authors assign pronouns.
-This suggests that an animal's size alone does not explain how authors assign pronouns to it.
 
 **Gender-neutral pronouns are uncommon.**
 
