@@ -23,7 +23,7 @@ Two books can sit side by side on a shelf, carry different publishers’ names, 
 
 <iframe src="https://public.tableau.com/views/GlobalDistributionofChildrensBookPublisherHeadquarters/HQMap?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="650" style="border:none;" title="Global Distribution of Children's Book Publisher Headquarters"></iframe>
 
-_Figure 8: Global Distribution of Children’s Book Publisher Headquarters. This map shows the headquarters locations of 117 publishing imprints across 17 cities. New York City has the largest share, with 81 imprints (69.2%), followed by London with 8.5%. Together, New York and London account for about 78% of the mapped imprints. Data: publisher names from Walsh, “Bears Will Be Boys,” The Pudding; headquarters locations researched by our team. Map: Paws for Perspective team (Tableau)._
+_Figure 8: Global Distribution of Children’s Book Publisher Headquarters. This map shows the headquarters locations of 117 publishing imprints across 17 cities. Data: publisher names from Walsh, “Bears Will Be Boys,” The Pudding; headquarters locations researched by our team. Map: Paws for Perspective team (Tableau)._
 
 ## Key Findings
 
