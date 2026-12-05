@@ -1,4 +1,7 @@
-
+---
+layout: default
+title: Methodology
+---
 
 <div class="chapter-banner" style="background-image:url('{{ '/images/collage/curious_george.jpeg' | relative_url }}')">
   <span class="chapter-kicker">ABOUT &amp; METHODOLOGY</span>
