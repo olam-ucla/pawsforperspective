@@ -30,9 +30,9 @@ Children's books are often among the first places where we encounter stories abo
 
 ## Our Research Questions
 
-> 1. How does pronoun use in children’s picture books vary by animal type, size, and ecological role, and how have the overall shares of characters called “he” and “she” changed since 1950?
-> 2. Where are the publishing imprints behind the books in our sample headquartered, and how concentrated are they in a few cities?
-> 3. What pronouns do people choose when continuing a story about an animal whose gender is unspecified, and how do their choices compare with pronoun use for the same kinds of animals in picture books?
+> **1.** How does pronoun use in children’s picture books vary by animal type, size, and ecological role, and how have the overall shares of characters called “he” and “she” changed since 1950?
+> **2.** Where are the publishing imprints behind the books in our sample headquartered, and how concentrated are they in a few cities?
+> **3.** What pronouns do people choose when continuing a story about an animal whose gender is unspecified, and how do their choices compare with pronoun use for the same kinds of animals in picture books?
 
 ## What We Investigate
 
