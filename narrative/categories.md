@@ -30,15 +30,15 @@ Our original dataset identifies animals by species but does not record their eco
 
 **Omnivores/scavengers:** Animals that consume both plant and animal matter or feed on remains left by other animals.
 
-These categories simplify complex ecological relationships. Some animals can be both predators and prey, while others have different diets depending on their environments. We assigned each species one primary category based on its typical characteristics. This makes comparisons possible but means our findings are restricted by our classification decisions.
+These  simplify complex ecological relationships. Some animals can be both predators and prey, while others have different diets depending on their environments. We assigned each species one primary category based on its typical characteristics. This makes comparisons possible but means our findings are restricted by our classification decisions.
 
-We also compared ecological roles across the four size categories used in our previous analysis to explore whether these relationships varied by animal size.
+We also compared ecological roles across the four size  used in our previous analysis to explore whether these relationships varied by animal size.
 
 
 ## What does the Data Show?
 
 <iframe src="https://public.tableau.com/views/pawsforperspective1/Sheet1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="300" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Predator, Prey/Herbivore and Omnivore Animal Characters"></iframe>
-*Figure 5: Pronouns by role. Male pronouns dominate across all three categories Data: Walsh, “Bears Will Be Boys,” The Pudding; role and size categories assigned by our team. Chart: Paws for Perspective team (Tableau).*
+*Figure 5: Pronouns by role. Male pronouns dominate across all three categories. Data: Walsh, “Bears Will Be Boys,” The Pudding; role and size categories assigned by our team. Chart: Paws for Perspective team (Tableau).*
 
 Predators have the strongest male imbalance, with approximately 73% of characters referred to as “he.” This compares with 66% among prey/herbivores and 61% among omnivores/scavengers. Omnivores and scavengers have the highest female share, at approximately 37%, while predators have the lowest.
 
