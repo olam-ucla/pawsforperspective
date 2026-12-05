@@ -70,17 +70,42 @@ Other missing information includes book sales, library circulation, reader demog
 Throughout the quarter, our understanding of our dataset developed as we went beyond our initial data visualizations and interpreting our findings. We initially focused on identifying the differences in gender representation among animal species throughout the decades, our analysis revealed the importance of considering uneven sample sizes, the classification of characters, and even the sizes of the animal species themselves. Creating the geographic visualization also reveals the distinction between publisher headquarters and the cultural and geographic origins of children's literature. The scope of our conclusion has constantly been reconsidered as our research has revealed so many new patterns and possibilities from our data set that we didn't even consider in the first place.
 
 ## 7. Ontology: How Our Categories Shape What We See
-rouillot argues that silences enter historical production at four moments: the making of sources, of archives, of narratives, and of retrospective significance (26). The creation of a dataset is one of those moments because you are actively sorting messy data in categories and making choices about how to do that. Here is how made those choices for our dataset: 
 
-Gender is recorded as a pronoun. The dataset treats gender as something a text states. A character shown as a girl through her clothing, her name, or her illustration, but never called "she," does not register as female. As a result, our findings describe what authors say about animals, not what readers see or infer. 
-    •    Studies we cite (Lindsay; Hill and Jacobs) suggest that readers lean heavily on illustrations, so our counts probably miss part of how these characters are actually gendered. This is also a limit of counting: as Walsh and Horowitz explain, a computer counts what is written and cannot infer what is only implied ("How Computers Read Texts").
-    •    He and she are the main categories, and everything else is "other." The "other" group, about 2.6% of records, combines "it" and "they." This treats masculine and feminine as the real categories and everything else as a residue. A deliberately neutral character, a nonbinary character, and a creature referred to as an object all land in one bucket. 
-The original researchers excluded animals with gendered names such as hens or roosters. They also excluded animals mentioned only in groups like "the birds". This produces a consistent comparison, but it takes out some of the clearest female and male animals. Our finding that birds come closest to parity, for instance, was calculated without hens. Walsh and Horowitz urge cleaning data until it is consistent before analysis ("Problems with Data"), but each cleaning rule is also a decision about which animals count.
-Popularity decides which books count. The books were selected through Goodreads, bestseller lists, and a university database, about thirty per decade. In Trouillot's terms, this is the making of an archive (26). This treats commercial and reader popularity as a representation of a book's cultural importance, and it favors English-language books from major publishers. Books that were less visible, independently published, or from other languages are absent, so "children's literature" in our charts really means prominent English, American picture books.
-Species, role, and size are fixed labels. The original data identifies species. We added predator, prey/herbivore, and omnivore/scavenger, and tiny, small, medium, and large, using our own judgment. Each animal received one role and one size. This simplifies real ecology, since foxes can be prey and bears are often scavengers, and it suggests that an animal has a single natural role. It also shapes our results. For example, our finding that predators skew most male depends on how we define "predator". A different team could have decided differently. 
-Place is a publisher's headquarters. Our map assigns each book to a city based on where its publisher is headquartered. This treats a publishing company's address as the book's location. It says nothing about where an author lived, where a story is set, or where a book was first published, and a current address may not match the one for when an older book was published. 
-Survey respondents are sorted into gender groups. The survey responses are grouped as women, men, and nonbinary. This lets us compare patterns, but it assumes those groups are stable categories. The nonbinary group has only 32 responses, so one response shifts its percentage by about three points. We report those counts, but the category structure limits what we can claim.
-What does this means for our arguments? These choices don't invalidate the patterns we found, but they set the boundaries of what the project can claim. We can say that, in this selection of popular books, "he" is the most common pronoun for animals. We can't say how children read these characters, what gender they are imagined to have, or what stories look like outside this selection. 
+Trouillot argues that silences enter historical production at four moments: the making of sources, of archives, of narratives, and of retrospective significance (26). Creating a dataset is one of those moments, because it means actively sorting messy material into categories and making choices about how to do that. Here is how we made those choices for our dataset.
+
+### Gender is recorded as a pronoun
+
+The dataset treats gender as something a text states. A character shown as a girl through her clothing, her name, or her illustration, but never called "she," does not register as female. As a result, our findings describe what authors say about animals, not what readers see or infer.
+
+Studies we cite (Lindsay; Hill and Jacobs) suggest that readers lean heavily on illustrations, so our counts probably miss part of how these characters are actually gendered. This is also a limit of counting: as Walsh and Horowitz explain, a computer counts what is written and cannot infer what is only implied ("How Computers Read Texts").
+
+### "He" and "she" are the main categories, and everything else is "other"
+
+The "other" group, about 2.6% of records, combines "it" and "they." This treats masculine and feminine as the real categories and everything else as leftovers. A deliberately neutral character, a nonbinary character, and a creature referred to as an object all land in one bucket.
+
+### Some animals are left out entirely
+
+The original researchers excluded animals with gendered names, such as hens or roosters, and animals mentioned only in groups, like "the birds." This produces a consistent comparison, but it removes some of the most clearly female and male animals. Our finding that birds come closest to parity, for instance, was calculated without hens. Walsh and Horowitz urge cleaning data until it is consistent before analysis ("Problems with Data"), but each cleaning rule is also a decision about which animals count.
+
+### Popularity decides which books count
+
+The books were selected through Goodreads, bestseller lists, and a university database, about thirty per decade. In Trouillot's terms, this is the making of an archive (26). It treats commercial and reader popularity as a stand-in for a book's cultural importance, and it favors English-language books from major publishers. Books that were less visible, independently published, or written in other languages are absent, so "children's literature" in our charts really means prominent English-language, American picture books.
+
+### Species, role, and size are fixed labels
+
+The original data identifies species. We added the roles predator, prey/herbivore, and omnivore/scavenger, and the sizes tiny, small, medium, and large, using our own judgment. Each animal received one role and one size. This simplifies real ecology, since foxes can be prey and bears are often scavengers, and it suggests that each animal has a single natural role. It also shapes our results: our finding that predators skew most male depends on how we defined "predator." A different team could have decided differently.
+
+### Place is a publisher's headquarters
+
+Our map assigns each book to a city based on where its publisher is headquartered. This treats a publishing company's address as the book's location. It says nothing about where an author lived, where a story is set, or where a book was first published, and a publisher's current address may not match where it was when an older book came out.
+
+### Survey respondents are sorted into gender groups
+
+The survey responses are grouped as women, men, and nonbinary. This lets us compare patterns, but it assumes those groups are stable categories. The nonbinary group has only 32 responses, so a single response shifts its percentage by about three points. We report those counts, but the category structure limits what we can claim.
+
+### What this means for our argument
+
+These choices do not invalidate the patterns we found, but they set the boundaries of what the project can claim. We can say that, in this selection of popular books, "he" is the most common pronoun for animals. We cannot say how children read these characters, what gender readers imagine them to have, or what stories look like outside this selection.
 
 ## Conclusion
 
