@@ -17,7 +17,7 @@ title: Conclusion
 
 ## What Have We Learned?
 
-Across both picture books and reader stories, "he" is the default pronoun for animal characters. Even when an animal’s sex is unspecified, authors and readers alike tend to reach for masculine pronouns first. This holds true even among women and nonbinary writers continuing a story from scratch. Yet breaking "animals" down by species, ecological role, and time shows that this default is not uniform. Who gets called "he" or "she" depends heavily on what kind of animal is on the page.
+Across both picture books and reader stories, "he" is usually the default pronoun for animal characters. Even when an animal’s sex is unspecified, authors and readers alike tend to reach for masculine pronouns first. This holds true even among women and nonbinary writers continuing a story from scratch. Yet breaking "animals" down by species, ecological role, and time shows that this default is not uniform. Who gets called "he" or "she" depends heavily on what kind of animal is on the page.
 
 ## Returning to Our Research Questions
 
@@ -35,7 +35,9 @@ Looking across our five areas of analysis shows how animal characters are gender
 
 ## Broader Implications
 
-Counting pronouns tells us what is on the page, and in what proportions. But a child reading a story encounters gender through both labels and actions. Calling a character "Mother Rabbit" or "Mrs. Fox" establishes gender immediately. When a bookshelf routinely casts male wolves and predators as active explorers while reserving female pronouns for domestic roles or specific species like birds, children absorb subtle lessons about who leads and who follows. Recognizing where the "animal = male" assumption takes over gives authors, educators, and parents the awareness to make more intentional choices. Both in the stories they write and in how they bring characters to life.
+Our study works with the proportions of certain pronouns in children's books but it is important to consider the implications of our findings. (Note that these are not officially our findings, but speculation about potential implications). 
+
+A child reading a story encounters gender through more than just the chosen pronouns. Calling a character "Mother Rabbit" or "Mrs. Fox" establishes gender immediately. Or when a book routinely portrays male characters as active explorers while reserving female ones for more domestic or traditional roles, children absorb subtle lessons about who leads and who follows. Recognizing where these assumptions gives authors, educators, and parents the awareness to make more intentional choices. Both in the stories they write and in how they bring characters to life.
 
 ## Limitations and Future Research
 
