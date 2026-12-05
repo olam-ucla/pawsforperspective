@@ -70,7 +70,7 @@ To preserve analytical consistency across decades of publication, strict methodo
 
 After identifying our sources, we organized and transformed the information to make comparisons possible.
 
-Before analysis we standardized the data, following Walsh and Horowitz's warning that results are only as good as the data behind them ("Problems with Data," 63). A computer cannot infer that two spellings refer to the same thing, so each species and publisher imprint needed one consistent label. For example, *Aladdin*, *Atheneum*, and *Margaret K. McElderry Books* share a New York address and were assigned to one city before mapping. Starting with manually inputting the publishing headquarters in Excel, the text file was connected to the **`kids-book-animals.csv`** file on Tableau Desktop.
+Before analysis we standardized the data, following Walsh and Horowitz's warning that results are only as good as the data behind them ("Problems with Data" 63). A computer cannot infer that two spellings refer to the same thing, so each species and publisher imprint needed one consistent label. For example, *Aladdin*, *Atheneum*, and *Margaret K. McElderry Books* share a New York address and were assigned to one city before mapping. Starting with manually inputting the publishing headquarters in Excel, the text file was connected to the **`kids-book-animals.csv`** file on Tableau Desktop.
 
 ### Organizing animal characters
 
@@ -120,79 +120,4 @@ information about publishing imprints and their
 headquarters.
 
 This involved connecting **117 publishing imprints** with
-their associated headquarters locations and geographic
-coordinates.
-
-We used these records to create a spatial visualization
-examining where the publishers represented in our dataset
-are geographically concentrated.
-
-This was an additional research decision made by our team.
-The original animal-character dataset does not directly
-contain all of this geographic information.
-
-### Counting and its Limits
-
-Our counting follows what Walsh and Horowitz call distant reading: we look for patterns and outliers across hundreds of characters, then return to close reading of particular books and studies to interpret them ("Distant Reading," 103). Counting has a limit they also describe: a computer counts the words on the page and cannot infer what is only implied ("How Computers Read Texts", 89). A survey story that says only "the bear" therefore has no recorded pronoun. For example, in *Figure 4* (Narrative: Species and Gender), distribution of pronouns according to animal size does not appear to explain much of the variation.
-
-### Data limitations
-
-Throughout processing, we had to make decisions about
-missing information, inconsistent categories, and the
-interpretation of ambiguous records.
-
-We recognize that every additional classification introduces
-assumptions. For this reason, we distinguish between
-information directly included in the original dataset and
-categories developed by our team.
-
-For a more detailed examination of these limitations,
-see our [Data Critique](../datacritique.html).
-
-## 3. Presentation: How Do We Communicate Our Findings?
-
-The final level of our project concerns how we present
-our research to an audience.
-
-Rather than presenting our findings as a collection of
-unconnected charts, we use a website to integrate our
-data, visualizations, and written interpretation into
-a broader narrative.
-
-We use several digital tools and methods:
-
-**Tableau**
-
-We use Tableau to create interactive visualizations that help readers explore gender representation across species, animal categories, publication periods, and publishing geography. The visualizations presented on this site include bar charts, a time-series chart, and a chart comparing pronoun representation across animal role and size.
-
-Yau argues that choosing a chart starts with understanding how visual encodings represent data, and that every chart should answer the audience's "so what?" ("Foundational Visualization Skills"). We followed this by pairing each figure with a caption that states its finding in plain language, and by matching chart type to variable: a line chart for change over time and a heat map for role and size.
-
-**Palladio and network visualization**
-
-We use network visualization to illustrate relationships
-between animal species and the pronouns associated with
-them.
-
-For *Figure 2* (Narrative: Species and Gender) we used a network because the question concerns relationships between species and pronouns. Weingart warns that networks can be applied to almost any data but should be used on far fewer projects, and that standard measures such as centrality were built for networks with one kind of node, so they do not carry their usual meaning when a network has two kinds ("Demystifying Networks"). Ours has two, species and pronouns, so we do not size nodes by centrality and use the network only to show which species connect to which pronouns. Weingart also notes that cutting edges to keep a network readable can add bias. Showing only the ten most frequent species is deceptive to the audience.
-
-**Spatial visualization**
-
-We map publisher headquarters to examine the geographic concentration of the imprints represented in our research. The map shows that **69.2% of the imprints (81 out of 117)** are associated with New York City. It shows where those publishers are headquartered, but does not establish how editorial standards are set. Our interpretation draws on critical cartography, including the work of J. B. Harley and David Turnbull.
-
-Turnbull argues that maps decide which questions can be asked and which cannot: a Mercator projection shows a straight-line direction but hides the shortest route (exhibit 10). Our [map of publisher headquarters (Figure 8, Narrative: Publishing Geography)]({{ '/narrative/geography.html#mapping-publisher-headquarters' | relative_url }}) works the same way. It shows where imprints are based, but not where authors lived, where stories are set, or where books were first published. We therefore treat it as a map of the publishing industry, not of literary origins, and read New York's dominance as evidence about who holds the power to publish.
-
-**HTML, CSS, and GitHub Pages**
-
-We use HTML and CSS to structure and style the website,
-while GitHub Pages provides the platform through which
-our project is publicly accessible.
-
-These presentation choices allow readers to engage
-with the data directly while also providing written
-interpretation and critical context.
-
-We believe that an effective Digital Humanities project
-should not simply make information available. It should
-help readers understand why the information matters.
-
----
+their associated headquarters locations and
