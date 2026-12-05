@@ -21,17 +21,17 @@ Across both picture books and reader stories, "he" is the default pronoun for an
 
 ## Returning to Our Research Questions
 
-Looking across our five areas of analysis answers how animal characters are gendered in children’s literature—and how readers carry those expectations forward:
+Looking across our five areas of analysis shows how animal characters are gendered in children's books, and how readers carry those expectations forward:
 
-**Species, Class, and Size**: "He/him" dominates nine of the ten most frequent animal species (led by foxes at 89.5% and dogs at 80.5%) as well as broad biological classes like reptiles and marine mammals. Birds are the lone exception, with "she/her" at 51.4%. Meanwhile, physical size alone shows no statistically significant effect (p = 0.12).
+**Species, Class, and Size**: "He/him" is the most common pronoun for nine of the ten most frequent species and for most broad animal classes. Birds are the one exception, where "she/her" is slightly more common. An animal's size, on its own, does not appear to make a meaningful difference.
 
-**Ecological Roles**: Predators carry the steepest male skew at roughly 73% "he/him," compared to 66% for prey/herbivores and 61% for omnivores/scavengers. Unlike some findings in children's film, however, prey animals in picture books are still predominantly male—proving that the male default extends across all roles. 
+**Ecological Roles**: Predators are the most male-dominated group, but prey animals and omnivores are still referred to as "he" more often than "she." This suggests that the male default extends across all roles, not just to animals associated with hunting.
 
-**Historical Trends**: Rather than showing steady, linear progress toward gender parity, our post-1950 sample reveals that "she/her" representation climbed through the late twentieth century to peak at roughly 40%–50% in the mid-1980s and mid-1990s, before slipping back to a 30%–35% plateau in the 2000s, 2010s, and 2020s.
+**Historical Trends**: Female representation did not rise steadily over time. In our sample, "she/her" grew through the late twentieth century, peaked around the 1980s and 1990s, and then leveled off at a lower share after 2000.
 
-**Publishing Geography**: Mapping 117 publishers shows that nearly 78% of the books in our collection trace back to headquarters in New York (69.2%) and London (8.5%). The patterns we observe therefore largely reflect the editorial and cultural norms of those major publishing hubs.
+**Publishing Geography**: Most of the publishing imprints in our collection are based in just two cities, New York and London. The patterns we see may therefore largely reflect the norms of those major publishing centers.
 
-**Reader Perceptions**: When given an ungendered animal prompt, survey respondents across all gender groups chose "he" most often—including women, who used "he" more than twice as often as "she" (50.6% vs. 21.3%). Comparing books and survey responses by species revealed that writers in the survey used "she" even less frequently than published books did for six of the seven animals tested.
+**Reader Perceptions**: When people continued a story about an ungendered animal, "he" was the most common choice in every respondent group, including women, who used "he" more than twice as often as "she." For six of the seven animals, survey writers used "she" even less often than the picture books did.
 
 ## Broader Implications
 
