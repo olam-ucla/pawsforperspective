@@ -183,9 +183,7 @@ We use several digital tools and methods:
 
 **Tableau**
 
-We use Tableau to create interactive visualizations
-that help readers explore gender representation across
-species, categories, and other variables. We use Tableau to create interactive visualizations that help readers explore gender representation across species, animal categories, publication periods, and publishing geography. The visualizations presented on this site include bar charts, a time-series chart, and a chart comparing pronoun representation across animal role and size.
+We use Tableau to create interactive visualizations that help readers explore gender representation across species, animal categories, publication periods, and publishing geography. The visualizations presented on this site include bar charts, a time-series chart, and a chart comparing pronoun representation across animal role and size.
 
 **Palladio and network visualization**
 
