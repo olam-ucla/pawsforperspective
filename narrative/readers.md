@@ -38,7 +38,7 @@ When we looked at what people called the animals in their stories, “he” came
 
 <iframe title="Share of she pronouns for seven animal groups in picture books versus survey stories" src="https://public.tableau.com/views/TheSheGapPictureBooksImaginedStories/TheSheGap?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="600" style="border: none;" allowfullscreen></iframe>
 
-*Figure 10: Share of “she” for seven animal groups in picture books published 1950–1999 and in survey stories, counting only “he” and “she". (41.3% in books vs. 19.7% in the survey). Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
+*Figure 10: Share of “she” for seven animal groups in picture books published 1950–1999 and in survey stories, counting only “he” and “she". Data: Walsh, “Bears Will Be Boys,” The Pudding. Chart: Paws for Perspective team (Tableau).*
 
 We also wanted to see how often the same kinds of animals were called “she” in picture books and in stories people made up for the survey. The graph connects each of the seven animal groups to both sources, using picture books published from 1950 to 1999. We counted only entries labeled “he” or “she,” so a thicker line means a larger share of those entries used “she.”
 
