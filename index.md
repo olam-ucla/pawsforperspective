@@ -19,7 +19,7 @@ title: Home
 
 <figure class="wrap-right">
   <img src="{{ '/images/llama.jpeg' | relative_url }}" alt="Llama Llama from Llama Llama Red Pajama">
-  <figcaption>Llama Llama Red Pajama</figcaption>
+  <figcaption>Llama Llama Red Pajama (Anna Dewdney, 2005)</figcaption>
 </figure>
 
 When a children's book tells us that "the bear rubbed *his* eyes" or "the mouse tucked in *her* babies," it makes a choice that most readers never notice. *Paws for Perspective* looks at those choices. Using 841 animal characters from about 284 picture books published between 1697 and 2023, we ask which animals get called "he," which get called "she," and which are left as "it." We also look at whether these patterns depend on an animal's species, its role as predator or prey, the decade a book was published, and where its publisher is based.
@@ -82,11 +82,22 @@ By looking closely at animal characters, we can investigate the assumptions that
 
 ## Image Credits
 
-Pictures across this site come from children's books featuring animal characters:
-[The Very Hungry Caterpillar](https://www.penguinrandomhouse.com/books/558496/all-about-the-very-hungry-caterpillar-by-eric-carle/) ·
-[Where the Wild Things Are](https://www.bbc.com/culture/article/20230522-where-the-wild-things-are-the-best-childrens-book-ever) ·
-[Charlotte's Web](https://elmstreetbooks.com/book/9780063448155) ·
-[Curious George](https://www.amazon.com/Curious-George-Movie-Touch-Feel/dp/0618605878) ·
-[The Rainbow Fish](https://northsouth.com/books/rainbow-fish/) ·
-[Pete the Cat](https://www.etsy.com/listing/1220693719/pete-the-cat-decal-its-all-good-pete-the) ·
-[Little Critter](https://www.goodreads.com/topic/show/22341635-classic-children-s-picture-book-with-a-family-of-brown-grey-hairy-anim)
+The pictures on this site come from children's books featuring animal characters. They are used here for educational, non-commercial purposes, and all rights belong to their creators and publishers.
+
+| Picture | Book and creator | Where it appears |
+|---|---|---|
+| Brown bear | *Brown Bear, Brown Bear, What Do You See?* by Bill Martin Jr., illustrated by Eric Carle (1967) | Home and Introduction banners |
+| Llama Llama | *Llama Llama Red Pajama* by Anna Dewdney (2005) | Home page; Reader Perceptions banner |
+| Horton | *Horton Hears a Who!* by Dr. Seuss (1954) | Introduction |
+| Lyle | *Lyle, Lyle, Crocodile* by Bernard Waber (1965) | Introduction |
+| Chester the raccoon | *The Kissing Hand* by Audrey Penn, illustrated by Ruth E. Harper and Nancy M. Leak (1993) | Reader Perceptions; Species and Gender banner |
+| Wild Things | [*Where the Wild Things Are*](https://www.bbc.com/culture/article/20230522-where-the-wild-things-are-the-best-childrens-book-ever) by Maurice Sendak (1963) | Narrative Overview banner |
+| Rainbow Fish | [*The Rainbow Fish*](https://northsouth.com/books/rainbow-fish/) by Marcus Pfister (1992) | Animal Categories banner |
+| Wilbur and Charlotte | [*Charlotte's Web*](https://elmstreetbooks.com/book/9780063448155) by E. B. White, illustrated by Garth Williams (1952) | Historical Trends banner |
+| Little Critter | [*Little Critter*](https://www.goodreads.com/topic/show/22341635-classic-children-s-picture-book-with-a-family-of-brown-grey-hairy-anim) series by Mercer Mayer | Publishing Geography banner |
+| The caterpillar | [*The Very Hungry Caterpillar*](https://www.penguinrandomhouse.com/books/558496/all-about-the-very-hungry-caterpillar-by-eric-carle/) by Eric Carle (1969) | Conclusion banner |
+| The Pigeon, Elephant and Piggie | *Don't Let the Pigeon Drive the Bus!* and the *Elephant & Piggie* series by Mo Willems | Data Critique banner |
+| Curious George | [*Curious George Touch and Feel Book*](https://www.amazon.com/Curious-George-Movie-Touch-Feel/dp/0618605878), based on the characters by H. A. Rey and Margret Rey | Methodology and About the Team banners |
+| Pete the Cat | [*Pete the Cat*](https://www.etsy.com/listing/1220693719/pete-the-cat-decal-its-all-good-pete-the) by James Dean and Eric Litwin | Bibliography banner |
+
+The peeking storybook characters around the site are original drawings by Madison Rebaud.
