@@ -15,42 +15,13 @@ title: Methodology
   </div>
 </div>
 
-## Our Mission
-
-Paws for Perspective is a Digital Humanities project investigating
-how animal characters are gendered in children's picture books.
-
-We examine the language used to describe animals, particularly
-the pronouns assigned to them, and explore how these patterns
-vary across species and historical periods.
-
-Our project is interested in a seemingly simple question:
-why are some animals more likely to be described as "he,"
-while others are more frequently described as "she" or "it"?
-
-By combining data analysis, visualization, and critical
-interpretation, we investigate how language can reflect
-broader cultural assumptions about gender.
-
-Our goal is not simply to count animal characters, but to
-consider what those counts reveal, what they leave out,
-and how digital methods can help us ask new questions
-about familiar stories.
-
----
-
 # Project Methodology
 
-Our project explores the historical evolution and cultural execution of gender representation among animal characters in popular English-language children's picture books. While most interpretations of literature often focus on human protagonists, nonhuman characters carry deep-seated social weight in early childhood socialization, commonly serving as unspoken conduits for gender norms and societal expectations.
+*Paws for Perspective* is a Digital Humanities project about the pronouns given to animal characters in popular English-language children's picture books. Animal characters can seem neutral, but each one is called "he," "she," or "it" by someone. Studies of children's books find that the gap between male and female characters is widest among animals (McCabe et al. 197, 209), and readers tend to assume that an animal of unspecified gender is male (DeLoache et al. 163). We ask which animals receive which pronouns, and whether the pattern varies by species, ecological role, publication period, publisher location, or what readers imagine when they write their own stories.
 
-To analyze these patterns, our digital methodology addresses three levels of
-Digital Humanities research: **Sources, Processing, and
-Presentation.**
+We combine data analysis, visualization, and critical interpretation. Our goal is not simply to count animal characters, but to ask what those counts reveal, what they leave out, and how digital methods can help us ask new questions about familiar stories.
 
-Each level involves decisions that influence the final
-research. These decisions are not neutral. The sources we
-select, the categories we create, and the ways we visualize
-our findings all shape what our audience is able to see.
+This page is organized around three levels of a Digital Humanities project: **Sources, Processing, and Presentation.** Decisions at each level are not neutral. Michel-Rolph Trouillot argues that "power begins at the source" of any historical story (29). We borrow that idea here: the sources we select, the categories we create, and the charts we draw all shape what our audience is able to see.
 
 ## 1. Sources: Where Does Our Data Come From?
 
