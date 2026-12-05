@@ -62,7 +62,7 @@ title: About the Team
     <span class="team-role">Project Manager</span>
     <a class="linkedin-icon" href="https://www.linkedin.com/in/olivia-lam-6a056a259/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" alt="Olivia on LinkedIn"></a>
     <p>Olivia is a second-year Statistics & Data Science major with a Film minor. She is from Canada and enjoys sewing.</p>
-    <p>Her primary role is coordinating the project, organizing team responsibilities, and overseeing the overall research process.</p>
+    <p>Her primary role is coordinating the project, organizing team responsibilities, and overseeing the overall research process. She also was in charge of debugging and adding features to the website.</p>
   </div>
 
   <div class="team-card">
@@ -71,7 +71,7 @@ title: About the Team
     <span class="team-role">Data Specialist</span>
     <a class="linkedin-icon" href="https://www.linkedin.com/in/spoorthi-saranu/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" alt="Spoorthi on LinkedIn"></a>
     <p>Spoorthi is a second-year Statistics and Data Science major with a Data Science Engineering minor. She is from Charlotte, North Carolina, and loves kombucha.</p>
-    <p>Her primary role is working with the dataset and supporting the data organization and analytical process.</p>
+    <p>Her primary role is working with the dataset and supporting the data organization and analytical process. She assisted with website design and writing.</p>
   </div>
 
   <div class="team-card">
@@ -80,25 +80,25 @@ title: About the Team
     <span class="team-role">Web Designer</span>
     <a class="linkedin-icon" href="https://www.linkedin.com/in/madison-rebaud-230907300/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" alt="Madison on LinkedIn"></a>
     <p>Madison is a third-year Art History major with a French minor. She is from San Francisco, California, and enjoys getting lost in museums.</p>
-    <p>Her primary role is contributing to the visual design and presentation of the website.</p>
+    <p>Her primary role is contributing to the visual design and presentation of the website. She participated in data analysis and writing. </p>
   </div>
 
   <div class="team-card">
     <img class="team-photo" src="{{ '/images/Updated headshot.jpg' | relative_url }}" alt="Photo of Anika Chatradhi">
     <h3>Anika Chatradhi</h3>
-    <span class="team-role">Data Visualization Specialist</span>
+    <span class="team-role">Content Developer</span>
     <a class="linkedin-icon" href="https://www.linkedin.com/in/anika-chatradhi/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" alt="Anika on LinkedIn"></a>
     <p>Anika is a third-year Statistics and Data Science major with a History minor. She is from San Jose, California.</p>
-    <p>Her primary role is developing the visualizations that communicate the project's findings.</p>
+    <p>Her primary role is developing and organizing the written content that supports the project's argument.</p>
   </div>
 
   <div class="team-card">
     <img class="team-photo" src="{{ '/images/murad.jpg' | relative_url }}" alt="Photo of Murad Cajee">
     <h3>Murad Cajee</h3>
-    <span class="team-role">Content Developer</span>
+    <span class="team-role">Data Visualization Specialist</span>
     <a class="linkedin-icon" href="https://www.linkedin.com/in/muradcajee/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" alt="Murad on LinkedIn"></a>
     <p>Murad is a second-year Digital Humanities major from Stockton, California. He enjoys exploring fashion, music, and entrepreneurship, and hopes to start his own creative business someday.</p>
-    <p>His primary role is developing and organizing the written content that supports the project's argument.</p>
+    <p>His primary role is developing, designing and embedding the visualizations that communicate our project's findings. He also participated in analysis of said visualizations.</p>
   </div>
 
   <div class="team-card">
