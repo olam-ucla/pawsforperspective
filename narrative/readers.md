@@ -32,15 +32,13 @@ In The Pudding’s survey, an animal heads to the river. More than 1,300 respond
 
 <iframe src="https://public.tableau.com/views/DigitalHumanities-FinalProjectCharts/Question1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="600" style="border: none;" allowfullscreen></iframe>
 
-Among survey responses with a recorded pronoun, “he” was the most common choice in all three respondent groups shown. It accounted for 50.6% of responses from women, 57.5% from men, and 46.9% from nonbinary respondents. That last number is worth reading carefully. “He” came first even though more than half of those respondents, taken together, chose something else. The nonbinary group includes 32 usable responses, so a single different answer would move its percentage by about three points.
+When we looked at what people called the animals in their stories, “he” came up most often in all three groups. Among responses with a recorded pronoun, “he” accounted for 50.6% of answers from women, 57.5% from men, and 46.9% from nonbinary respondents. For that last group, it helps to look at the actual counts. Of the 32 responses, 15 used “he” and 17 used “she,” “it,” or “they.” Just one more “he” response would have brought it to exactly half, a change of about three percentage points.
 
 <iframe src="https://public.tableau.com/views/TheSheGapPictureBooksImaginedStories/TheSheGap?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="600" style="border: none;" allowfullscreen></iframe>
 
-The network graph brings us back to the bear discussed at the beginning. Each animal connects to two sources, the published books from 1950 through 1999 and the survey stories. The thicker the connection, the larger the share called “she” among entries labeled either “he” or “she.” Here we ask a narrower question than we did in the bar chart. A response that calls the bear “it” has something to tell us about storytelling, even though it falls outside this particular comparison.
+We wanted to see how often the same kinds of animals were called “she” in picture books and in stories people made up for the survey. The graph connects each of the seven animal groups to both sources, using picture books published from 1950 to 1999. We counted only entries labeled “he” or “she,” so a thicker line means a larger share of those entries used “she.”
 
-Among the entries labeled either “he” or “she,” the share labeled “she” was lower in the survey than in the books for six of the seven animal groups. Bears showed the largest difference. That comparison gives us a better answer to our opening question than the survey total alone. Even when we keep the animal the same, how often it gets called “she” can change between a published book and a story someone makes up.
-
-<!-- Add the final percentages for bears in the two sources and name the animal that breaks the six-of-seven pattern. -->
+“She” was less common in the survey for six of the seven animal groups. Bears showed the biggest gap, with 41.3% in the books and 19.7% in the survey. Cats were the one exception, with nearly the same share in both sources (33.3% in the books and 34.4% in the survey). What stood out to us was that bears and cats switched places. Bears had a higher share of “she” than cats in the books, and cats had a higher share in the survey. Looking at the animals one at a time shows just how differently the two sources can portray the same animal.
 
 ## Interpretation
 
