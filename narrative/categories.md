@@ -38,7 +38,7 @@ We also compared ecological roles across the four size categories used in our pr
 ## What does the Data Show?
 
 <iframe src="https://public.tableau.com/views/pawsforperspective1/Sheet1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="300" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Predator, Prey/Herbivore and Omnivore Animal Characters"></iframe>
-*Figure 5: Pronouns by role. Predators are about 73% "he/him," compared with about 66% for prey and herbivores and about 61% for omnivores and scavengers. Data: Walsh, “Bears Will Be Boys,” The Pudding; role and size categories assigned by our team. Chart: Paws for Perspective team (Tableau).*
+*Figure 5: Pronouns by role. Male pronouns dominate across all three categories Data: Walsh, “Bears Will Be Boys,” The Pudding; role and size categories assigned by our team. Chart: Paws for Perspective team (Tableau).*
 
 Predators have the strongest male imbalance, with approximately 73% of characters referred to as “he.” This compares with 66% among prey/herbivores and 61% among omnivores/scavengers. Omnivores and scavengers have the highest female share, at approximately 37%, while predators have the lowest.
 
