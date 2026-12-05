@@ -9,7 +9,6 @@ title: The Narrative
   <p>Is “he” an equally good guess for a bear, a cat, and a duck? Start here.</p>
   <div class="chapter-jumps">
     <a href="#the-gender-behind-the-animal">The Gender Behind the Animal</a>
-    <a href="#pronoun-lab">Try the Pronoun Lab</a>
     <a href="#explore-the-research">Explore the Research</a>
   </div>
 </div>
@@ -23,8 +22,6 @@ Judy DeLoache and her colleagues caught a moment like this in a study of mothers
 There is a notable distinction between the words on the page and the ones a reader brings to it. We argue that “he” often serves as a default for an animal character. One place we can see that happening is in the stories people wrote themselves. "He" was consistently the most used pronoun for animal characters. But this leads to a more specific question. Is “he” an equally good guess for a bear, a cat, and a duck?
 
 ---
-
-{% include pronoun-lab.html %}
 
 #### Explore the Research
 
