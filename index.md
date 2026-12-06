@@ -99,5 +99,3 @@ The pictures on this site come from children's books featuring animal characters
 | The Pigeon, Elephant and Piggie | *Don't Let the Pigeon Drive the Bus!* and the *Elephant & Piggie* series by Mo Willems | Data Critique banner |
 | Curious George | *Curious George Touch and Feel Book*, based on the characters by H. A. Rey and Margret Rey | Methodology and About the Team banners |
 | Pete the Cat | *Pete the Cat* by James Dean and Eric Litwin | Bibliography banner |
-
-The peeking storybook characters around the site are original drawings by Madison Rebaud.
