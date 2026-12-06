@@ -167,7 +167,7 @@ We use Tableau to create interactive visualizations that help readers explore ge
 
 Yau argues that choosing a chart starts with understanding how visual encodings represent data, and that every chart should answer the audience's "so what?" ("Foundational Visualization Skills"). We followed this by pairing each figure with a caption that states its finding in plain language, and by matching chart type to variable: a line chart for change over time and a heat map for role and size.
 
-**Palladio and network visualization**
+**Network visualization**
 
 We use network visualization to illustrate relationships
 between animal species and the pronouns associated with
