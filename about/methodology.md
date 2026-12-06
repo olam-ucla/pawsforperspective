@@ -29,7 +29,7 @@ Our primary research relies on the *Bears Will Be Boys* dataset created by resea
 
 In our chosen dataset, a book dataset is paired with a reader survey, which lets us compare what authors wrote with what readers imagine. Trouillot argues that power enters history at the source, because making traces also makes silences (29). Our sources show this at **two stages**:
 1. The original researchers chose books through *Goodreads*, a bestseller list, and a university database, which is the making of an archive (26).
-2. They also recorded gender only through pronouns, so anything with an illustration, name, or action conveys left no trace. We discuss these silences in the Data Critique.
+2. They recorded gender comes from the words in the text like pronouns, gendered names, titles such as "Mrs.," and family terms such as "Mother Rabbit." Anything conveyed through an illustration or a character's actions were not recorded. This is discussed in the Data Critique. 
 
 **We use two datasets from the project:**
 
