@@ -21,7 +21,7 @@ Two books can sit side by side on a shelf, carry different publishers’ names, 
 
 ## Mapping Publisher Headquarters
 
-<iframe src="https://public.tableau.com/views/GlobalDistributionofChildrensBookPublisherHeadquarters/HQMap?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="650" style="border:none;" title="Global Distribution of Children's Book Publisher Headquarters"></iframe>
+<iframe id="figure-8" src="https://public.tableau.com/shared/9SWRR2PDM?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="650" style="border:none;" title="Global Distribution of Children's Book Publisher Headquarters"></iframe>
 
 _Figure 8: Global Distribution of Children’s Book Publisher Headquarters. This map shows the headquarters locations of 117 publishing imprints across 17 cities. Data: publisher names from Walsh, “Bears Will Be Boys,” The Pudding; headquarters locations researched by our team. Map: Paws for Perspective team (Tableau)._
 
