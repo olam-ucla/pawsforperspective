@@ -8,7 +8,7 @@ title: Home
   <h1>Is a bear a he, a she, a they, or an it?</h1>
   <p>A Digital Humanities project on the pronouns given to animal characters in children's books.</p>
   <div class="chapter-jumps">
-    <a href="{{ '/narrative/' | relative_url }}">Start the Narrative</a>
+    <a href="{{ '/narrative/introduction.html' | relative_url }}">Start the Narrative</a>
     <a href="#our-research-questions">Our Research Questions</a>
     <a href="#pronoun-lab">Try the Pronoun Lab</a>
     <a href="#what-we-investigate">What We Investigate</a>
